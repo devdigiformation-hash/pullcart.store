@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "groceries",
+    "name": "Groceries & Essentials",
+    "tag": "Everyday, Elevated",
+    "desc": "Pantry staples, snacks and essentials, bought by weight and habit.",
+    "guideTitle": "Buy essentials by weight and habit",
+    "guide": [
+      "Groceries reward arithmetic: grams, pack count and how fast your household actually uses something. A familiar masala, a larger soap bar and snacks in sensible packs beat a cupboard of experiments.",
+      "For food, read ingredients, allergens and pack size on the listing. For essentials, compare weight before brand loyalty takes over."
+    ],
+    "checks": [
+      "Pack size, weight and count",
+      "Ingredients and allergens for food",
+      "Storage and household usage rate"
+    ],
+    "areas": [
+      [
+        "Pantry",
+        "Familiar staples in the right size prevent waste."
+      ],
+      [
+        "Snacks",
+        "Small variety packs first, big boxes later."
+      ],
+      [
+        "Personal Essentials",
+        "Compare by weight, not by wrapper."
+      ],
+      [
+        "Household",
+        "Usage rate decides whether a bundle is value."
+      ]
+    ],
+    "products": [
+      {
+        "id": "liquid-iv-firecracker-16",
+        "name": "Liquid I.V. Hydration Multiplier, Popsicle Firecracker, 16 Sticks",
+        "sub": "Pantry",
+        "visual": "x-electrolyte",
+        "visualLabel": "Electrolyte drink mix",
+        "merchant": "global",
+        "url": "https://www.amazon.com/dp/B0CHN5D13P",
+        "attrs": [
+          "16 single-serving sticks",
+          "Electrolyte drink mix",
+          "Popsicle Firecracker flavour"
+        ],
+        "note": "Single-serving electrolyte sticks for a gym bag, a long drive or a hot afternoon. Read the sugar, sodium and ingredient information on the listing before making it a daily habit.",
+        "overseas": false
+      },
+      {
+        "id": "chomps-original-beef-10",
+        "name": "Chomps Original Beef Sticks, 10-Pack",
+        "sub": "Snacks",
+        "visual": "x-beefsticks",
+        "visualLabel": "Beef sticks",
+        "merchant": "global",
+        "url": "https://www.amazon.com/dp/B07D3NS8NW",
+        "attrs": [
+          "Ten individually wrapped sticks",
+          "Grass-fed beef",
+          "Shelf-stable"
+        ],
+        "note": "Individually wrapped beef sticks for a desk drawer, gym bag or long drive. Read the ingredients and dietary information on the listing before stocking up.",
+        "overseas": false
+      },
+      {
+        "attrs": [
+          "50 single-serve packets",
+          "Milk chocolate flavour",
+          "Made with real cocoa and milk"
+        ],
+        "id": "swiss-miss-cocoa-50",
+        "merchant": "global",
+        "name": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 1.38 oz, 50-Count",
+        "note": "A pantry box of hot cocoa for the whole cold season, one packet at a time. Check the best-by date and allergen notes.",
+        "overseas": false,
+        "sub": "Pantry",
+        "url": "https://www.amazon.com/dp/B07HFKB7D6",
+        "visual": "x-hotcocoa",
+        "visualLabel": "Mug of hot cocoa with marshmallows"
+      },
+      {
+        "attrs": [
+          "Assorted melting-centre truffles",
+          "15.2 oz bag",
+          "Individually wrapped"
+        ],
+        "id": "lindt-lindor-assorted",
+        "merchant": "global",
+        "name": "Lindt LINDOR Assorted Chocolate Truffles, 15.2 oz Bag",
+        "note": "Holiday chocolates for guests, stockings and the office desk. Order with cool weather in your favour and check allergens.",
+        "overseas": false,
+        "sub": "Snacks",
+        "url": "https://www.amazon.com/dp/B00UXI3PEM",
+        "visual": "x-lindor",
+        "visualLabel": "Wrapped chocolate truffles"
+      },
+      {
+        "attrs": [
+          "24 chocolates",
+          "Hazelnut, almond and coconut varieties",
+          "Gift box packaging"
+        ],
+        "id": "ferrero-rocher-24",
+        "merchant": "global",
+        "name": "Ferrero Rocher Chocolate Collection Gift Box, 24 Count",
+        "note": "The classic gold-wrapped gift box for winter visits and thank-yous. Check the best-by date on the listing before ordering.",
+        "overseas": false,
+        "sub": "Snacks",
+        "url": "https://www.ebay.com/p/2119145568?iid=167858399970",
+        "visual": "x-ferrero",
+        "visualLabel": "Gold-wrapped chocolates in a gift box"
+      },
+      {
+        "id": "ghirardelli-peppermint-bark",
+        "name": "GHIRARDELLI Peppermint Bark SQUARES Assortment Holiday Gift Box 24.7 oz",
+        "sub": "Snacks",
+        "visual": "x-ghirardelli-peppermint-bark",
+        "visualLabel": "Peppermint bark chocolate gift box",
+        "merchant": "global",
+        "url": "https://www.amazon.com/dp/B0D79SV8P4",
+        "attrs": [
+          "Peppermint bark squares",
+          "Holiday gift box",
+          "24.7 oz"
+        ],
+        "note": "Peppermint bark in a gift-ready holiday box. Check expiry and warm-weather shipping notes.",
+        "overseas": false
+      },
+      {
+        "id": "tide-odor-defense-63",
+        "name": "Tide Odor Defense + Oxi Laundry Detergent Pacs, Original, 63 Count",
+        "sub": "Household",
+        "visual": "x-tide-odor-defense-63",
+        "visualLabel": "Laundry detergent pacs tub",
+        "merchant": "global",
+        "url": "https://www.amazon.com/dp/B0B1VVM7WF",
+        "attrs": [
+          "63 pacs",
+          "Odor defense + Oxi",
+          "HE compatible"
+        ],
+        "note": "Pre-measured pacs for heavy winter laundry loads. Keep away from children and check machine compatibility.",
+        "overseas": false
+      },
+      {
+        "id": "kinder-bueno-10",
+        "name": "Kinder Bueno Milk Chocolate Wafer Bar, 10 Count",
+        "sub": "Snacks",
+        "visual": "x-kinder-bueno-10",
+        "visualLabel": "Milk chocolate hazelnut wafer bars",
+        "merchant": "global",
+        "url": "https://www.ebay.com/itm/407263008661",
+        "attrs": [
+          "Hazelnut wafer",
+          "10 count",
+          "New listing"
+        ],
+        "note": "Crisp hazelnut wafers for winter tea and gifting. Check expiry date on the listing before ordering.",
+        "overseas": false
+      },
+      {
+        "id": "starbucks-peppermint-mocha-kcup",
+        "name": "Starbucks Peppermint Mocha K-Cup Pods, 60-Pack",
+        "sub": "Pantry",
+        "visual": "x-starbucks-peppermint-mocha-kcup",
+        "visualLabel": "Peppermint mocha coffee pods box",
+        "merchant": "global",
+        "url": "https://www.ebay.com/itm/197430721873",
+        "attrs": [
+          "Peppermint mocha",
+          "60 pods",
+          "K-Cup compatible"
+        ],
+        "note": "Holiday peppermint mocha at home, one pod at a time. Check expiry and machine compatibility.",
+        "overseas": false
+      },
+      {
+        "id": "crest-3d-white-stain-eraser",
+        "name": "Crest 3D White Stain Eraser Toothpaste, Polishing Mint, 2.7 oz",
+        "sub": "Personal Essentials",
+        "visual": "x-crest-3d-white-stain-eraser",
+        "visualLabel": "Whitening toothpaste tube",
+        "merchant": "global",
+        "url": "https://www.ebay.com/itm/406745310522",
+        "attrs": [
+          "Fluoride whitening",
+          "Polishing mint",
+          "2.7 oz"
+        ],
+        "note": "An everyday whitening toothpaste for tea and coffee season. Check expiry and seller feedback.",
+        "overseas": false
+      }
+    ]
+  }
+]
