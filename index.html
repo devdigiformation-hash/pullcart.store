@@ -106,7 +106,7 @@
     background:var(--orange);color:#fff;font-size:11px;font-weight:700;display:none;place-items:center;line-height:1}
   .badge.on{display:grid}
   .search-pill{display:flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 15px;border-radius:999px;
-    border:1px solid var(--line);background:rgba(255,255,255,.85);color:var(--faint);font-size:14px;font-weight:500;min-width:210px}
+    border:1px solid var(--line);background:rgba(255,255,255,.85);color:var(--faint);font-size:14px;font-weight:500;min-width:110px}
   .search-pill svg{width:17px;height:17px;flex:none}
   .search-pill:hover{border-color:rgba(255,106,0,.6);color:var(--muted)}
   /* ---------- buttons / chips ---------- */
@@ -1035,7 +1035,7 @@
     <div class="head-acts">
       <button class="search-pill" data-act="open-search" aria-label="Search guides and picks">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <span>Search the universe…</span>
+        <span>Search</span>
       </button>
       <button class="icon-btn" data-act="go-compare" aria-label="Comparison">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M5 7l7-2 7 2M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0ZM8 21h8"/></svg>
@@ -1285,14 +1285,11 @@ function subHref(c,sub){ return "#/c/"+c.slug+"/"+subSlug(sub); }
    Sub-categories are the catalogue's own, in the visitor's region,
    so no menu stop ever leads to an empty page. */
 const MENU_LABELS={electronics:"Electronics",women:"Women's Fashion",beauty:"Beauty",
-  home:"Home & Living",toys:"Toys & Hobbies",gaming:"PC & Gaming",kitchen:"Kitchen",
+  home:"Home & Living",toys:"Toys & Hobbies",gaming:"PC & Gaming",kitchen:"Kitchen Appliances",
   men:"Men's Fashion",fitness:"Fitness",auto:"Automotive",sports:"Sports"};
 const MENU_CATS=["electronics","women","beauty","home","toys","gaming","kitchen","men",
   "fitness","auto","sports"];
-const MENU_ITEMS=[{slug:"electronics"},{slug:"women"},{slug:"beauty"},{slug:"home"},
-  {slug:"toys"},
-  {slug:"gaming"},{slug:"kitchen"},{slug:"men"},{slug:"fitness"},{slug:"auto"},
-  {slug:"sports"}];
+const MENU_ITEMS=[{slug:"electronics"},{slug:"women"},{slug:"beauty"},{slug:"home"},{slug:"kitchen"},{slug:"toys"},{slug:"gaming"},{slug:"men"},{slug:"fitness"},{slug:"auto"},{slug:"sports"}];
 const CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 function subLabel(c,sub){
   if(c.slug==="toys"&&sub==="RC Vehicles") return "RC Cars & Trucks";
