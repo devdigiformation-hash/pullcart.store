@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="description" content="PULLCART — eleven buying guides and carefully chosen product picks for shoppers in Pakistan and beyond, with links to check the latest price and details at partner stores." />
+<meta name="description" content="PULLCART — eleven buying guides and carefully chosen product picks for shoppers worldwide, with links to check the latest price and details at partner stores." />
 <link rel="icon" href="assets/Pullcart_Symbol_Transparent.png" />
-<title>PULLCART — Pakistan's Shopping Universe</title>
+<title>PULLCART — Your Global Shopping Destination</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
@@ -1073,7 +1073,7 @@
       </div>
     </div>
     <div class="foot-disc"><b>Affiliate disclosure:</b> PULLCART is a product-discovery and affiliate platform. We do not sell, stock, fulfil or ship products, and we are not the store you buy from. Links marked “Check Price” open a specific product at a partner store; PULLCART may earn a commission on qualifying purchases made through affiliate links, at no extra cost to you. We do not type prices onto our pages because prices, delivery and availability change — check the latest price and details at the partner store before ordering. Photographs on PULLCART are category and product-type visuals, labelled as such; confirm the exact item and variant at the partner store. <a href="#/page/disclosure">Read the full disclosure</a></div>
-    <div class="foot-base"><span>© 2026 PULLCART · Pakistan and international views</span><span>Guides in English</span></div>
+    <div class="foot-base"><span>© 2026 PULLCART · Global Edition</span><span>Guides in English</span></div>
   </div>
 </footer>
 <div class="overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search PULLCART">
@@ -1081,7 +1081,7 @@
     <form class="search-top" id="search-form">
       <div class="search-box">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="search-input" type="search" placeholder="Earbuds, air fryer, khaddar…" autocomplete="off" aria-label="Search guides and picks" />
+        <input id="search-input" type="search" placeholder="Earbuds, air fryer, luggage…" autocomplete="off" aria-label="Search guides and picks" />
         <button class="btn" type="submit" style="min-height:48px">Search</button>
       </div>
       <button class="icon-btn" type="button" data-act="close-search" aria-label="Close search">
@@ -1220,10 +1220,10 @@ function detectPakistan(){
   return tz==="Asia/Karachi"||locales.some(function(l){return /[-_]PK\b/i.test(l||"");});
 }
 const inPakistan=detectPakistan();
-function pakistanView(){ return inPakistan; }
-function viewLabel(){ return pakistanView()?"Pakistan view":"International view"; }
+function pakistanView(){ return false; }
+function viewLabel(){ return pakistanView()?"Global view":"Global view"; }
 /* Region rules: global picks appear in both views. Pakistan-marketplace
-   picks appear in the Pakistan view only, unless the owner flags a specific
+   picks appear in the Global view only, unless the owner flags a specific
    overseas-shipped item with overseas:true. Merchant codes are internal. */
 function productVisible(p){ return !!p && (pakistanView() || p.overseas===true || p.merchant==="global"); }
 function visibleProducts(){ return Object.values(PRODUCTS).filter(productVisible); }
@@ -1870,18 +1870,18 @@ function viewHome(){
       '<img class="hero-logo" src="assets/Pullcart_Logo_Transparent.png" alt="PULLCART" />'+
       '<span class="hero-kick"><b>'+viewLabel().toUpperCase()+'</b> GUIDES BEFORE GRID</span>'+
       '<h1>Every cart.<br /><span class="o">One universe.</span></h1>'+
-      '<p class="hero-sub">Eleven buying guides and a short list of specific, useful picks — chosen for shoppers in Pakistan and beyond, with links to check the latest price and details at the partner store.</p>'+
+      '<p class="hero-sub">Eleven buying guides and a short list of specific, useful picks — chosen for shoppers worldwide, with links to check the latest price and details at the partner store.</p>'+
       '<div class="hero-ctas"><a class="btn" href="#/categories">Explore the guides '+I.arrow+'</a>'+
       '<a class="btn btn-ghost" href="#/page/about">How PULLCART works</a></div>'+
-      '<div class="hero-stats"><span><b>11</b> guides</span><span><b>'+visibleProducts().length+'</b> picks in this view</span><span><b>2</b> region views</span></div>'+
+      '<div class="hero-stats"><span><b>11</b> guides</span><span><b>'+visibleProducts().length+'</b> picks in this view</span><span><b>Global</b> edition</span></div>'+
     '</div></section>'+
-  '<div class="wrap">'+
+  '<div class="wrap">'+promoBannerHTML("home-promo",true)+
   mSection("Discover Smarter","Technology","Coordinated devices and desk setups chosen for compatibility.","m-grid-wide",["electronics","gaming"])+
   mSection("Make Everyday Living","Better","Practical home comfort and countertop appliances built to last.","m-grid-even",["home","kitchen"])+
   mSection("Discover Your","Personal Style","Timeless wardrobe staples and everyday accessories.","m-grid-wide",["men","women"])+
   '<section class="block"><div class="sec-head"><div><h2>Start with the <span class="o">guide</span></h2>'+
   '<p>Three editorial starting points. The guide comes first; the product links follow.</p></div></div>'+feats+'</section>'+
-  ''+promoBannerHTML("home-promo",false)+'<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
+  '<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
   '<p>Specific products with original buying notes. Use “Check Price” to see the latest price and details at the partner store.</p></div></div>'+
   '<div class="rail">'+rail+'</div></section>'+
   '<section class="block"><div class="sec-head"><div><h2>Curated <span class="o">collections</span></h2>'+
@@ -2032,7 +2032,7 @@ function viewCompare(){
   app.innerHTML='<div class="wrap"><div class="view-head">'+crumb([["Home","#/"],["Comparison"]])+
     '<h1>Side by side</h1><p>Up to three picks, judged on what is actually stated.</p></div>'+body+'</div>';
 }
-function searchHints(){ return pakistanView()?["Earbuds","Air fryer","Khaddar","Treadmill","Dash cam","Biryani","Guide"]:["Earbuds","Console","Comforter","Skincare","Tumbler","Guide"]; }
+function searchHints(){ return pakistanView()?["Earbuds","Console","Comforter","Skincare","Tumbler","Guide"]:["Earbuds","Console","Comforter","Skincare","Tumbler","Guide"]; }
 function searchAll(q){
   q=q.trim().toLowerCase(); if(!q) return {cats:[],prods:[]};
   const words=q.split(/\s+/);
@@ -2052,12 +2052,12 @@ function viewSearch(q){
 }
 const PAGES={
   about:{t:"About PULLCART",h:
-    '<p class="lede">PULLCART is a cinematic product-discovery platform for shoppers in Pakistan and beyond — part buying guide, part editorial shopping magazine.</p>'+
+    '<p class="lede">PULLCART is a cinematic product-discovery platform for shoppers worldwide — part buying guide, part editorial shopping magazine.</p>'+
     '<h2>What we do</h2><p>We publish twelve category guides and a short list of specific products in each. Picks are selected for clear everyday utility and current shopper demand, then written up in our own words with the checks that matter before you buy.</p>'+
     '<h2>What we don\'t do</h2><p>PULLCART does not sell, stock, fulfil or ship anything, and we are not the store you buy from. Every pick links to a specific partner-store listing, where price, delivery, payment, seller and returns are handled by that store; check the latest details there.</p>'+
     '<h2>Why no prices on our pages?</h2><p>Prices change, and a typed number goes stale the day it is written. “Check Price” takes you to the partner store to check the latest price and details, rather than asking you to trust an old figure.</p>'+
     '<h2>Photography</h2><p>Images on PULLCART are category and product-type visuals, labelled as such. They set the scene; confirm the exact model, variant and packaging at the partner store.</p>'+
-    '<h2>Region views</h2><p>The Pakistan view shows the full short list, including picks from Pakistan marketplaces. The international view shows the international picks. Your device timezone and locale choose the view automatically.</p>'},
+    ''},
   contact:{t:"Contact",h:
     '<p class="lede">The right inbox depends on the question — and for orders, it is never us.</p>'+
     '<h2>Orders, delivery and returns</h2><p>PULLCART never takes orders or payments. Anything about an order — delivery, refunds, returns, warranty or a seller — is handled by the partner store and the seller on the listing you bought from. Keep your order confirmation from that store; it contains the correct support route.</p>'+
@@ -2068,7 +2068,7 @@ const PAGES={
     '<h2>Does PULLCART sell these products?</h2><p>No. We publish guides and link to specific products at partner stores. The store and its seller handle price, payment, delivery, warranty and returns.</p>'+
     '<h2>Why is there no price on the card?</h2><p>Because prices change. “Check Price” opens the specific listing, where you can check the latest price and delivery details.</p>'+
     '<h2>Is the photograph the exact model?</h2><p>No — photographs are labelled product-type visuals. Always judge the exact model, colour and variant from the partner-store listing.</p>'+
-    '<h2>Why do some picks only appear in Pakistan?</h2><p>Pakistan-marketplace picks are shown to visitors in Pakistan. The international view keeps the international picks. Your view is chosen automatically from your device timezone and locale.</p>'+
+    ''+
     '<h2>Do you earn money from links?</h2><p>PULLCART may earn a commission on qualifying purchases made through affiliate links, at no extra cost to you. See the affiliate disclosure for the full picture.</p>'+
     '<h2>Where is my wishlist saved?</h2><p>In your browser, for this visit only. There are no PULLCART accounts and no checkout here.</p>'},
   disclosure:{t:"Affiliate Disclosure",h:
