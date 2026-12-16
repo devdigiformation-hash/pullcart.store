@@ -973,6 +973,22 @@
   .promo-banner-wrap{margin:26px 0 8px}
   .promo-banner{width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;display:block;border-radius:24px;box-shadow:var(--shadow);background:#fff}
   @media (max-width:880px){.promo-banner{border-radius:16px}}
+
+  .cat-carousel{position:relative;margin:28px 0 6px;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff;border:1px solid var(--line)}
+  .cat-carousel-track{display:flex;transition:transform .55s cubic-bezier(.22,.7,.2,1);will-change:transform}
+  .cat-carousel-slide{flex:0 0 100%;width:100%;display:block}
+  .cat-carousel-slide img{width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;display:block;background:#fff}
+  .cc-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:40px;height:40px;min-height:40px;border-radius:50%;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(12px);color:var(--ink);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(17,17,20,.3)}
+  .cc-btn:hover{border-color:var(--orange);color:var(--orange-d)}
+  .cc-prev{left:14px}
+  .cc-next{right:14px}
+  .cc-bar{position:absolute;left:0;right:0;bottom:12px;z-index:3;display:flex;align-items:center;justify-content:center;gap:8px;pointer-events:none}
+  .cc-dots{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--line);pointer-events:auto}
+  .cc-dot{width:8px;height:8px;min-height:8px;padding:0;border:0;border-radius:999px;background:rgba(17,17,20,.25);transition:width .25s,background .25s}
+  .cc-dot.on{width:22px;background:var(--orange)}
+  .cc-play{width:30px;height:30px;min-height:30px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(12px);color:var(--ink);display:grid;place-items:center;pointer-events:auto;font-size:11px;font-weight:800}
+  @media (max-width:880px){.cat-carousel{border-radius:16px}.cc-btn{width:34px;height:34px;min-height:34px}.cc-bar{bottom:8px}}
+  @media (prefers-reduced-motion:reduce){.cat-carousel-track{transition:none}}
 </style>
 </head>
 <body>
@@ -1647,6 +1663,79 @@ function promoBannerHTML(key, eager){
   return '<div class="promo-banner-wrap"><picture><source type="image/webp" srcset="assets/banners/banner-'+key+'-1x.webp 1232w, assets/banners/banner-'+key+'-2x.webp 2172w" sizes="(max-width:1280px) 100vw, 1232px" /><img class="promo-banner" src="assets/banners/banner-'+key+'-1x.webp" alt="'+alt+'" width="1232" height="411" '+load+' /></picture></div>';
 }
 
+
+const CAROUSEL_SLIDES=[
+  {key:"electronics",href:"#/c/electronics",alt:"Electronics & Smart Tech Showcase"},
+  {key:"home",href:"#/c/home",alt:"Home & Living Showcase"},
+  {key:"kitchen",href:"#/c/kitchen",alt:"Home & Kitchen Showcase"},
+  {key:"women",href:"#/c/women",alt:"Women's Fashion Showcase"},
+  {key:"men",href:"#/c/men",alt:"Men's Fashion Collection"},
+  {key:"beauty",href:"#/c/beauty",alt:"Beauty & Personal Care Collection"},
+  {key:"fitness",href:"#/c/fitness",alt:"Health & Fitness Banner"},
+  {key:"auto",href:"#/c/auto",alt:"Automotive & Car Accessories Showcase"},
+  {key:"sports",href:"#/c/sports",alt:"Sports & Outdoor Collection"},
+  {key:"groceries",href:"#/c/groceries",alt:"Groceries & Essentials Showcase"},
+  {key:"toys-rc-vehicles",href:"#/c/toys/rc-vehicles",alt:"RC Cars & Hobby Showcase"},
+  {key:"toys-diecast-and-models",href:"#/c/toys/diecast-and-models",alt:"Die-Cast Model Cars Collection"}
+];
+let ccTimer=null;
+function carouselHTML(){
+  const slides=CAROUSEL_SLIDES.map(function(s,i){
+    const load=i===0?'fetchpriority="high" loading="eager"':'loading="lazy"';
+    return '<a class="cat-carousel-slide" href="'+s.href+'" aria-label="'+esc(s.alt)+'"><picture><source type="image/webp" srcset="assets/banners/banner-'+s.key+'-1x.webp 1232w, assets/banners/banner-'+s.key+'-2x.webp 2172w" sizes="(max-width:1280px) 100vw, 1232px" /><img src="assets/banners/banner-'+s.key+'-1x.webp" alt="'+esc(s.alt)+'" width="1232" height="411" '+load+' /></picture></a>';
+  }).join("");
+  const dots=CAROUSEL_SLIDES.map(function(s,i){
+    return '<button type="button" class="cc-dot'+(i===0?' on':'')+'" data-cc-dot="'+i+'" aria-label="Go to slide '+(i+1)+'"></button>';
+  }).join("");
+  return '<section class="cat-carousel" id="cat-carousel" aria-roledescription="carousel" aria-label="Category Banners">'+
+    '<div class="cat-carousel-track" id="cc-track">'+slides+'</div>'+
+    '<button type="button" class="cc-btn cc-prev" id="cc-prev" aria-label="Previous slide">&#8249;</button>'+
+    '<button type="button" class="cc-btn cc-next" id="cc-next" aria-label="Next slide">&#8250;</button>'+
+    '<div class="cc-bar"><div class="cc-dots">'+dots+'</div><button type="button" class="cc-play" id="cc-play" aria-label="Pause carousel">&#10074;&#10074;</button></div>'+
+    '</section>';
+}
+function initCarousel(){
+  const root=document.getElementById("cat-carousel");
+  if(!root) return;
+  if(ccTimer){ clearInterval(ccTimer); ccTimer=null; }
+  const track=document.getElementById("cc-track");
+  const dots=Array.prototype.slice.call(root.querySelectorAll("[data-cc-dot]"));
+  const playBtn=document.getElementById("cc-play");
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let idx=0, paused=reduced, sx=0;
+  function go(n){
+    idx=(n+CAROUSEL_SLIDES.length)%CAROUSEL_SLIDES.length;
+    track.style.transform="translate3d(-"+(idx*100)+"%,0,0)";
+    dots.forEach(function(d,i){ d.classList.toggle("on",i===idx); });
+  }
+  function start(){
+    if(ccTimer) clearInterval(ccTimer);
+    if(paused) return;
+    ccTimer=setInterval(function(){ go(idx+1); }, 5000);
+  }
+  function setPaused(p){
+    paused=p;
+    playBtn.innerHTML=paused?"&#9654;":"&#10074;&#10074;";
+    playBtn.setAttribute("aria-label",paused?"Play carousel":"Pause carousel");
+    if(paused&&ccTimer){ clearInterval(ccTimer); ccTimer=null; } else start();
+  }
+  document.getElementById("cc-prev").addEventListener("click",function(){ setPaused(true); go(idx-1); });
+  document.getElementById("cc-next").addEventListener("click",function(){ setPaused(true); go(idx+1); });
+  dots.forEach(function(d){ d.addEventListener("click",function(){ setPaused(true); go(+d.getAttribute("data-cc-dot")); }); });
+  playBtn.addEventListener("click",function(){ setPaused(!paused); });
+  root.addEventListener("mouseenter",function(){ if(ccTimer){ clearInterval(ccTimer); ccTimer=null; } });
+  root.addEventListener("mouseleave",function(){ if(!paused) start(); });
+  root.addEventListener("focusin",function(){ if(ccTimer){ clearInterval(ccTimer); ccTimer=null; } });
+  root.addEventListener("focusout",function(){ if(!paused) start(); });
+  root.addEventListener("touchstart",function(e){ sx=e.touches[0].clientX; },{passive:true});
+  root.addEventListener("touchend",function(e){
+    const dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>40){ setPaused(true); go(dx<0?idx+1:idx-1); }
+  },{passive:true});
+  if(reduced){ playBtn.innerHTML="&#9654;"; playBtn.setAttribute("aria-label","Play carousel"); }
+  start();
+}
+
 function viewHome(){
   const tiles=HERO_TILES.map(function(t,i){
     return '<div class="tile '+t.layer+'" data-tile="'+i+'">'
@@ -1692,7 +1781,7 @@ function viewHome(){
   '<a class="sec-link" href="#/categories">All guides '+I.arrow+'</a></div>'+bento()+'</section>'+
   '<section class="block"><div class="sec-head"><div><h2>Start with the <span class="o">guide</span></h2>'+
   '<p>Three editorial starting points. The guide comes first; the product links follow.</p></div></div>'+feats+'</section>'+
-  ''+promoBannerHTML("home-promo",false)+'<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
+  '<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
   '<p>Specific products with original buying notes. Use “Check Price” to see the latest price and details at the partner store.</p></div></div>'+
   '<div class="rail">'+rail+'</div></section>'+
   '<section class="block"><div class="sec-head"><div><h2>Curated <span class="o">collections</span></h2>'+
@@ -1709,6 +1798,7 @@ function viewHome(){
   '<p>We would rather guide you well through a few specific products than bury you in an endless grid. Photographs here are labelled product-type visuals; confirm the exact item, the latest price and the seller at the partner store before ordering.</p>'+
   '</div></div></section></div>';
   initHero();
+  initCarousel();
 }
 function viewCategories(){
   app.innerHTML='<div class="wrap"><div class="view-head">'+crumb([["Home","#/"],["Guides"]])+
