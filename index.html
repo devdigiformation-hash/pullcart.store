@@ -1655,12 +1655,12 @@ function viewHome(){
       +'<span class="tile-lab"><i></i><span class="lab-full">'+esc(t.lab)+'</span><span class="lab-short">'+esc(t.s)+'</span></span></a></div>';
   }).join("");
   const feats=[
-    {slug:"electronics",vis:"electronics-9",rev:false},
-    {slug:"kitchen",vis:"kitchen-2",rev:true},
-    {slug:"home",vis:"home-3",rev:false}
+    {slug:"electronics",src:"assets/banners/guide-ecosystem.webp",rev:false},
+    {slug:"kitchen",src:"assets/banners/guide-kitchen-capacity.webp",rev:true},
+    {slug:"home",src:"assets/banners/guide-home-living.webp",rev:false}
   ].map(function(f){
     const c=catBy(f.slug);
-    return '<article class="feature'+(f.rev?" rev":"")+'"><div class="f-media product-media"><img class="product-image" src="'+img(f.vis)+'" alt="'+esc(c.name)+' — category visual" loading="eager" /><span class="visual-chip">GUIDE</span></div>'+
+    return '<article class="feature'+(f.rev?" rev":"")+'"><div class="f-media product-media"><img class="product-image" src="'+f.src+'" alt="'+esc(c.name)+' — guide visual" loading="eager" /><span class="visual-chip">GUIDE</span></div>'+
       '<div class="f-body"><span class="p-sub">'+esc(c.name)+' · Buying guide</span><h3>'+esc(c.guideTitle)+'</h3><p>'+esc(c.guide[0])+'</p>'+
       '<div class="f-acts"><a class="btn" href="#/c/'+c.slug+'">Read the guide '+I.arrow+'</a></div></div></article>';
   }).join("");
@@ -1758,7 +1758,8 @@ function viewCategory(slug,keepScroll,requestedSub){
     '</span><h2>'+esc(subLabel(c,catState.sub))+'</h2>'+
     (subArea?'<p>'+esc(subArea[1])+'</p>':"")+'</div>';
   const bannerKey=(catState.sub!=="All"&&PROMO_BANNERS[c.slug+"-"+subSlug(catState.sub)])?(c.slug+"-"+subSlug(catState.sub)):c.slug;
-  app.innerHTML=catHero(c)+'<div class="wrap">'+promoBannerHTML(bannerKey,false)+guide+
+  const heroBlock=PROMO_BANNERS[bannerKey]?('<div class="wrap" style="padding-top:24px">'+crumb([["Home","#/"],["Guides","#/categories"],[c.name]])+promoBannerHTML(bannerKey,true)+'</div>'):catHero(c);
+  app.innerHTML=heroBlock+'<div class="wrap">'+guide+
     '<div class="filterbar"><div class="chips" role="group" aria-label="Filter by sub-category">'+chips+'</div>'+
     '<label>SORT <select id="sort-sel" aria-label="Sort picks">'+
       '<option value="featured"'+(catState.sort==="featured"?" selected":"")+'>Editor\'s order</option>'+
