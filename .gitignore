@@ -6,3 +6,6 @@
 Thumbs.db
 node_modules/
 pullcart-deploy.zip
+
+/*.png
+/*.jpg

@@ -1,0 +1,145 @@
+[
+  {
+    "key": "home-promo",
+    "label": "Homepage Promotional",
+    "route": "#/",
+    "source_file": "Trending Tech Showcase Banner.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-home-promo-1x.webp",
+    "export_1x_size_kb": 72.1,
+    "export_2x": "assets/banners/banner-home-promo-2x.webp",
+    "export_2x_size_kb": 163.8
+  },
+  {
+    "key": "electronics",
+    "label": "Electronics",
+    "route": "#/c/electronics",
+    "source_file": "Electronics and Smart Tech Showcase.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-electronics-1x.webp",
+    "export_1x_size_kb": 71.5,
+    "export_2x": "assets/banners/banner-electronics-2x.webp",
+    "export_2x_size_kb": 156.0
+  },
+  {
+    "key": "home",
+    "label": "Home & Living",
+    "route": "#/c/home",
+    "source_file": "Pullcart Home & Living Banner.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-home-1x.webp",
+    "export_1x_size_kb": 123.6,
+    "export_2x": "assets/banners/banner-home-2x.webp",
+    "export_2x_size_kb": 323.1
+  },
+  {
+    "key": "kitchen",
+    "label": "Kitchen & Appliances",
+    "route": "#/c/kitchen",
+    "source_file": "Pullcart Home & Kitchen Showcase.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-kitchen-1x.webp",
+    "export_1x_size_kb": 111.3,
+    "export_2x": "assets/banners/banner-kitchen-2x.webp",
+    "export_2x_size_kb": 260.0
+  },
+  {
+    "key": "women",
+    "label": "Women's Fashion",
+    "route": "#/c/women",
+    "source_file": "pullcart-womens-fashion-8k.jpg",
+    "native_resolution": "7680x2560",
+    "export_1x": "assets/banners/banner-women-1x.webp",
+    "export_1x_size_kb": 128.2,
+    "export_2x": "assets/banners/banner-women-2x.webp",
+    "export_2x_size_kb": 382.5
+  },
+  {
+    "key": "men",
+    "label": "Men's Fashion",
+    "route": "#/c/men",
+    "source_file": "pullcart-mens-fashion-corrected.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-men-1x.webp",
+    "export_1x_size_kb": 89.0,
+    "export_2x": "assets/banners/banner-men-2x.webp",
+    "export_2x_size_kb": 211.5
+  },
+  {
+    "key": "beauty",
+    "label": "Beauty & Personal Care",
+    "route": "#/c/beauty",
+    "source_file": "Pullcart Beauty & Personal Care Collection.png",
+    "native_resolution": "2173x724",
+    "export_1x": "assets/banners/banner-beauty-1x.webp",
+    "export_1x_size_kb": 101.5,
+    "export_2x": "assets/banners/banner-beauty-2x.webp",
+    "export_2x_size_kb": 237.7
+  },
+  {
+    "key": "fitness",
+    "label": "Health & Fitness",
+    "route": "#/c/fitness",
+    "source_file": "Pullcart Health & Fitness Banner.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-fitness-1x.webp",
+    "export_1x_size_kb": 89.0,
+    "export_2x": "assets/banners/banner-fitness-2x.webp",
+    "export_2x_size_kb": 204.8
+  },
+  {
+    "key": "auto",
+    "label": "Automotive & Motorbikes",
+    "route": "#/c/auto",
+    "source_file": "Pullcart Automotive Accessories Showcase.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-auto-1x.webp",
+    "export_1x_size_kb": 111.1,
+    "export_2x": "assets/banners/banner-auto-2x.webp",
+    "export_2x_size_kb": 263.7
+  },
+  {
+    "key": "sports",
+    "label": "Sports & Outdoors",
+    "route": "#/c/sports",
+    "source_file": "Pullcart Sports & Outdoor Collection.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-sports-1x.webp",
+    "export_1x_size_kb": 117.2,
+    "export_2x": "assets/banners/banner-sports-2x.webp",
+    "export_2x_size_kb": 283.3
+  },
+  {
+    "key": "groceries",
+    "label": "Groceries & Essentials",
+    "route": "#/c/groceries",
+    "source_file": "Groceries and Essentials Showcase-3.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-groceries-1x.webp",
+    "export_1x_size_kb": 117.3,
+    "export_2x": "assets/banners/banner-groceries-2x.webp",
+    "export_2x_size_kb": 278.5
+  },
+  {
+    "key": "toys-rc-vehicles",
+    "label": "RC Cars & Trucks",
+    "route": "#/c/toys/rc-vehicles",
+    "source_file": "RC Cars and Hobby Showcase.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-toys-rc-vehicles-1x.webp",
+    "export_1x_size_kb": 108.0,
+    "export_2x": "assets/banners/banner-toys-rc-vehicles-2x.webp",
+    "export_2x_size_kb": 264.3
+  },
+  {
+    "key": "toys-diecast-and-models",
+    "label": "Diecast Models",
+    "route": "#/c/toys/diecast-and-models",
+    "source_file": "Pullcart Die-Cast Model Car Collection.png",
+    "native_resolution": "2172x724",
+    "export_1x": "assets/banners/banner-toys-diecast-and-models-1x.webp",
+    "export_1x_size_kb": 86.5,
+    "export_2x": "assets/banners/banner-toys-diecast-and-models-2x.webp",
+    "export_2x_size_kb": 192.0
+  }
+]

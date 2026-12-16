@@ -969,6 +969,10 @@
   }
   @media (max-width:350px){ .cat-burger span{display:none} }
   @media (min-width:881px){ .cat-panel{display:none} }
+
+  .promo-banner-wrap{margin:26px 0 8px}
+  .promo-banner{width:100%;height:auto;aspect-ratio:3/1;object-fit:contain;display:block;border-radius:24px;box-shadow:var(--shadow);background:#fff}
+  @media (max-width:880px){.promo-banner{border-radius:16px}}
 </style>
 </head>
 <body>
@@ -1620,6 +1624,29 @@ function initHero(){
   }
   heroAnim=requestAnimationFrame(frame);
 }
+
+const PROMO_BANNERS={
+  "home-promo":"PULLCART — Top Trending Products Showcase",
+  "electronics":"Electronics & Smart Tech Showcase",
+  "home":"Home & Living Showcase",
+  "kitchen":"Home & Kitchen Showcase",
+  "women":"Women's Fashion Showcase",
+  "men":"Men's Fashion Collection",
+  "beauty":"Beauty & Personal Care Collection",
+  "fitness":"Health & Fitness Banner",
+  "auto":"Automotive & Car Accessories Showcase",
+  "sports":"Sports & Outdoor Collection",
+  "groceries":"Groceries & Essentials Showcase",
+  "toys-rc-vehicles":"RC Cars & Hobby Showcase",
+  "toys-diecast-and-models":"Die-Cast Model Cars Collection"
+};
+function promoBannerHTML(key, eager){
+  if(!PROMO_BANNERS[key]) return "";
+  const alt=esc(PROMO_BANNERS[key]);
+  const load=eager?'fetchpriority="high" loading="eager"':'loading="lazy"';
+  return '<div class="promo-banner-wrap"><picture><source type="image/webp" srcset="assets/banners/banner-'+key+'-1x.webp 1232w, assets/banners/banner-'+key+'-2x.webp 2172w" sizes="(max-width:1280px) 100vw, 1232px" /><img class="promo-banner" src="assets/banners/banner-'+key+'-1x.webp" alt="'+alt+'" width="1232" height="411" '+load+' /></picture></div>';
+}
+
 function viewHome(){
   const tiles=HERO_TILES.map(function(t,i){
     return '<div class="tile '+t.layer+'" data-tile="'+i+'">'
@@ -1665,7 +1692,7 @@ function viewHome(){
   '<a class="sec-link" href="#/categories">All guides '+I.arrow+'</a></div>'+bento()+'</section>'+
   '<section class="block"><div class="sec-head"><div><h2>Start with the <span class="o">guide</span></h2>'+
   '<p>Three editorial starting points. The guide comes first; the product links follow.</p></div></div>'+feats+'</section>'+
-  '<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
+  ''+promoBannerHTML("home-promo",false)+'<section class="block"><div class="sec-head"><div><h2>One pick from <span class="o">every world</span></h2>'+
   '<p>Specific products with original buying notes. Use “Check Price” to see the latest price and details at the partner store.</p></div></div>'+
   '<div class="rail">'+rail+'</div></section>'+
   '<section class="block"><div class="sec-head"><div><h2>Curated <span class="o">collections</span></h2>'+
@@ -1730,7 +1757,8 @@ function viewCategory(slug,keepScroll,requestedSub){
   const subHead=catState.sub==="All"?"":'<div class="sub-page-head"><span>'+esc(c.name.toUpperCase())+
     '</span><h2>'+esc(subLabel(c,catState.sub))+'</h2>'+
     (subArea?'<p>'+esc(subArea[1])+'</p>':"")+'</div>';
-  app.innerHTML=catHero(c)+'<div class="wrap">'+guide+
+  const bannerKey=(catState.sub!=="All"&&PROMO_BANNERS[c.slug+"-"+subSlug(catState.sub)])?(c.slug+"-"+subSlug(catState.sub)):c.slug;
+  app.innerHTML=catHero(c)+'<div class="wrap">'+promoBannerHTML(bannerKey,false)+guide+
     '<div class="filterbar"><div class="chips" role="group" aria-label="Filter by sub-category">'+chips+'</div>'+
     '<label>SORT <select id="sort-sel" aria-label="Sort picks">'+
       '<option value="featured"'+(catState.sort==="featured"?" selected":"")+'>Editor\'s order</option>'+
