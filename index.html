@@ -1318,7 +1318,8 @@ function renderCatMenu(){
     }).join("")+
     '<div class="cat-item more" id="cat-more">'+
       '<button class="cat-link" type="button" aria-haspopup="true">More'+CHEV+'</button>'+
-      '<div class="cat-drop" id="more-drop"></div></div>';
+      '<div class="cat-drop" id="more-drop"></div></div>'+
+    '<div class="cat-item" id="cat-about"><a class="cat-link" href="#/page/about">About</a></div>';
   /* the phone panel: all twelve categories, each opening its own
      sub-categories (RC and Diecast inside Toys & Hobbies) */
   catPanel.innerHTML='<div class="cat-panel-in">'+
@@ -1390,7 +1391,8 @@ function layoutCatMenu(){
   const more=document.getElementById("cat-more");
   if(!items.length||!more) return;
   items.forEach(function(el){ el.classList.remove("menu-off","align-right"); });
-  const avail=catMenu.clientWidth, reserve=more.offsetWidth+2;
+  const aboutEl=document.getElementById("cat-about");
+  const avail=catMenu.clientWidth, reserve=more.offsetWidth+(aboutEl?aboutEl.offsetWidth+2:0)+2;
   let used=0; menuOverflow=[];
   items.forEach(function(el){
     const w=el.offsetWidth+2;
