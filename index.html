@@ -1491,9 +1491,15 @@ function card(p){
     '<div class="p-acts">'+priceLink(p)+
     '<button class="cmp-btn'+(compare.indexOf(p.id)>=0?" on":"")+'" data-act="cmp" data-id="'+p.id+'" aria-label="Compare '+esc(p.name)+'" title="Add to comparison">'+I.scales+'</button></div></div></article>';
 }
+
+const WORLD_IMAGES={
+  "electronics":"pullcart-world-electronics",
+  "gaming":"pullcart-world-gaming"
+};
+
 function catTile(c,cls){
   return '<a class="cat-tile '+(cls||"")+'" href="#/c/'+c.slug+'">'+
-    '<img src="'+img(c.slug+"-hero")+'" alt="'+esc(catAlt(c))+'" loading="eager" />'+
+    (WORLD_IMAGES[c.slug]?'<img src="assets/worlds/'+WORLD_IMAGES[c.slug]+'-1x.webp" srcset="assets/worlds/'+WORLD_IMAGES[c.slug]+'-1x.webp 1x, assets/worlds/'+WORLD_IMAGES[c.slug]+'-2x.webp 2x, assets/worlds/'+WORLD_IMAGES[c.slug]+'-3x.webp 3x" alt="'+esc(catAlt(c))+'" loading="eager" />':'<img src="'+img(c.slug+"-hero")+'" alt="'+esc(catAlt(c))+'" loading="eager" />')+
     '<span class="cat-count">'+visibleInCategory(c).length+' picks · guide</span>'+
     '<span class="cat-meta"><h3>'+esc(c.name)+'</h3><p>'+esc(c.tag)+'</p></span>'+
     '<span class="cat-arrow">'+I.arrow+'</span></a>';
