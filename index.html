@@ -1312,10 +1312,26 @@ function menuSubList(c){
     return '<li><a href="'+subHref(c,s)+'"><span>'+esc(subLabel(c,s))+'</span><small>'+subCount(c,s)+'</small></a></li>';
   }).join("");
 }
+
+const MENU_THUMBS={
+  electronics:"assets/orbit-electronics.webp",
+  women:"assets/orbit-women.webp",
+  beauty:"assets/orbit-beauty.webp",
+  home:"assets/orbit-home.webp",
+  kitchen:"assets/orbit-kitchen.webp",
+  toys:"assets/orbit-toys.webp",
+  gaming:"assets/orbit-gaming.webp",
+  auto:"assets/orbit-auto.webp",
+  men:"assets/worlds/pullcart-world-men-1x.webp",
+  fitness:"assets/worlds/pullcart-world-fitness-1x.webp",
+  sports:"assets/worlds/pullcart-world-sports-1x.webp"
+};
+function menuThumb(slug){ return MENU_THUMBS[slug]||img(slug+"-hero"); }
+
 function catDropHTML(c){
   return '<div class="cat-drop"><div class="cat-drop-card">'+
     '<a class="cat-drop-media" href="#/c/'+c.slug+'" aria-label="'+esc(c.name)+'">'+
-      '<img src="'+img(c.slug+"-hero")+'" alt="" loading="lazy" />'+
+      '<img src="'+menuThumb(c.slug)+'" alt="" loading="lazy" />'+
       '<span>'+visibleInCategory(c).length+' picks</span></a>'+
     '<div class="cat-drop-body"><p class="cat-drop-name">'+esc(c.name)+'</p>'+
       '<p class="cat-drop-tag">'+esc(c.tag)+'</p>'+
@@ -1350,7 +1366,7 @@ function renderCatMenu(){
     MENU_CATS.map(function(slug){
       const c=catBy(slug);
       return '<div class="acc" data-acc-cat="'+c.slug+'"><div class="acc-row">'+
-        '<a class="acc-main" href="#/c/'+c.slug+'"><img src="'+img(c.slug+"-hero")+'" alt="" loading="lazy" />'+
+        '<a class="acc-main" href="#/c/'+c.slug+'"><img src="'+menuThumb(c.slug)+'" alt="" loading="lazy" />'+
         '<span><b>'+esc(c.name)+'</b><small>'+visibleInCategory(c).length+' picks · guide</small></span></a>'+
         '<button class="acc-btn" type="button" data-acc="'+c.slug+'" aria-expanded="false" '+
           'aria-controls="acc-'+c.slug+'" aria-label="Sub-categories of '+esc(c.name)+'">'+CHEV+'</button></div>'+
@@ -2130,7 +2146,7 @@ function renderSugg(){
   sHint.innerHTML=(r.prods.length+r.cats.length)?"Press Enter for full results.":"No matches — try a shorter word.";
   sSugg.innerHTML=
     r.cats.slice(0,3).map(function(c){
-      return '<a href="#/c/'+c.slug+'"><img src="'+img(c.slug+"-hero")+'" alt="" /><span><span class="s-name">'+esc(c.name)+'</span><br /><span class="s-meta">'+esc(c.guideTitle)+'</span></span><span class="s-tag chip">Guide</span></a>';
+      return '<a href="#/c/'+c.slug+'"><img src="'+menuThumb(c.slug)+'" alt="" /><span><span class="s-name">'+esc(c.name)+'</span><br /><span class="s-meta">'+esc(c.guideTitle)+'</span></span><span class="s-tag chip">Guide</span></a>';
     }).join("")+
     r.prods.slice(0,7).map(function(p){
       return '<a href="#/p/'+p.id+'"><span class="sugg-media product-media"><img class="product-image" src="'+img(p.visual)+'" alt="" /></span><span><span class="s-name">'+esc(p.name)+'</span><br /><span class="s-meta">'+esc(p.cat.name)+' · '+esc(p.sub)+'</span></span><span class="s-tag chip">Pick</span></a>';
