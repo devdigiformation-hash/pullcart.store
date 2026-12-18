@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <meta name="description" content="Discover trending products, innovative gadgets, fashion, beauty, home essentials and top deals from leading online marketplaces worldwide." />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="icon" href="assets/Pullcart_Symbol_Transparent.png" />
 <title>PULLCART — Your Global Shopping Universe</title>
 <link rel="canonical" href="https://www.pullcart.store/" />
+<meta property="og:site_name" content="PULLCART" />
+<meta property="og:locale" content="en_US" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.pullcart.store/" />
 <meta property="og:title" content="PULLCART — Your Global Shopping Universe" />
@@ -17,7 +20,8 @@
 <meta name="twitter:title" content="PULLCART — Your Global Shopping Universe" />
 <meta name="twitter:description" content="Discover trending products, innovative gadgets, fashion, beauty, home essentials and top deals from leading online marketplaces worldwide." />
 <meta name="twitter:image" content="https://www.pullcart.store/assets/Pullcart_Logo_Transparent.png" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PULLCART","url":"https://www.pullcart.store/","description":"Discover trending products, innovative gadgets, fashion, beauty, home essentials and top deals from leading online marketplaces worldwide."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.pullcart.store/#organization","name":"PULLCART","url":"https://www.pullcart.store/","logo":"https://www.pullcart.store/assets/Pullcart_Logo_Transparent.png","description":"Global product-discovery and buying-guide platform curating trending and everyday products across leading online marketplaces."},{"@type":"WebSite","@id":"https://www.pullcart.store/#website","name":"PULLCART","url":"https://www.pullcart.store/","publisher":{"@id":"https://www.pullcart.store/#organization"},"description":"Discover trending products, innovative gadgets, fashion, beauty, home essentials and top deals from leading online marketplaces worldwide.","potentialAction":{"@type":"SearchAction","target":"https://www.pullcart.store/#/search/{search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+<script type="application/ld+json" id="ld-dynamic">{}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
@@ -1512,10 +1516,28 @@ document.addEventListener("keydown",function(e){
    inside its frame, in cards, product pages, rails, search results,
    wishlist, comparison and related picks. Do not add an opaque black or
    white product background, a crop, or a product-image zoom. */
-function mediaHTML(p){ return '<img class="product-image" src="'+img(p.visual)+'" alt="'+esc(p.visualLabel)+' — '+(p.visual.slice(-5)==="-hero"?"category visual":"product-type visual")+'" loading="eager" />'; }
+function marketplaceName(p){ return (p&&p.url&&p.url.indexOf("ebay.")>=0)?"eBay":"Amazon"; }
+function setPageSEO(cfg){
+  if(cfg.title) document.title=cfg.title;
+  const setMeta=function(sel,attr,val){ const el=document.querySelector(sel); if(el&&val) el.setAttribute(attr,val); };
+  setMeta('meta[name="description"]',"content",cfg.desc);
+  setMeta('link[rel="canonical"]',"href",cfg.canonical||"https://www.pullcart.store/");
+  setMeta('meta[property="og:title"]',"content",cfg.title);
+  setMeta('meta[property="og:description"]',"content",cfg.desc);
+  setMeta('meta[property="og:url"]',"content",cfg.canonical||"https://www.pullcart.store/");
+  setMeta('meta[property="og:type"]',"content",cfg.ogType||"website");
+  setMeta('meta[property="og:image"]',"content",cfg.ogImage||"https://www.pullcart.store/assets/Pullcart_Logo_Transparent.png");
+  setMeta('meta[name="twitter:title"]',"content",cfg.title);
+  setMeta('meta[name="twitter:description"]',"content",cfg.desc);
+  setMeta('meta[name="twitter:image"]',"content",cfg.ogImage||"https://www.pullcart.store/assets/Pullcart_Logo_Transparent.png");
+  const ld=document.getElementById("ld-dynamic");
+  if(ld) ld.textContent=cfg.jsonLd?JSON.stringify(cfg.jsonLd):"{}";
+}
+function mediaHTML(p){ return '<img class="product-image" src="'+img(p.visual)+'" alt="'+esc(p.name)+' — '+esc(p.sub)+' ('+esc(p.visualLabel)+')" title="'+esc(p.name)+'" loading="eager" />'; }
 function visualChip(p){ return p.visual.slice(-5)==="-hero"?"CATEGORY VISUAL":"TYPE VISUAL"; }
 function priceLink(p,cls){
-  return '<a class="'+(cls||"price-btn")+'" href="'+esc(p.url)+'" target="_blank" rel="noopener" data-product-link="'+p.id+'">Check Price '+I.ext+'</a>';
+  const m=marketplaceName(p);
+  return '<a class="'+(cls||"price-btn")+'" href="'+esc(p.url)+'" target="_blank" rel="noopener" data-product-link="'+p.id+'" aria-label="Check price for '+esc(p.name)+' on '+m+'">Check Price on '+m+' '+I.ext+'</a>';
 }
 function bindProductLinks(){
   if(!window.museShopping) return;
@@ -1853,6 +1875,12 @@ function initMotion(){
 }
 
 function viewHome(){
+  setPageSEO({
+    title:"PULLCART — Your Global Shopping Universe",
+    desc:"Discover trending products, innovative gadgets, fashion, beauty, home essentials and top deals from leading online marketplaces worldwide.",
+    canonical:"https://www.pullcart.store/",
+    jsonLd:{"@context":"https://schema.org","@type":"CollectionPage","name":"PULLCART — Your Global Shopping Universe","url":"https://www.pullcart.store/","description":"Eleven curated product-discovery worlds across Electronics, Gaming, Home, Kitchen, Fashion, Beauty, Fitness, Automotive, Toys, and Sports."}
+  });
   const tiles=HERO_TILES.map(function(t,i){
     return '<div class="tile '+t.layer+'" data-tile="'+i+'">'
       +'<a class="tile-card" style="animation-delay:'+(0.15+i*0.11)+'s" href="#/c/'+t.c+'" aria-label="Explore '+esc(t.lab)+'">'
@@ -1922,6 +1950,12 @@ function viewHome(){
   initMotion();
 }
 function viewCategories(){
+  setPageSEO({
+    title:"All 11 Shopping Categories & Buying Guides | PULLCART",
+    desc:"Browse eleven curated product-discovery worlds on PULLCART — buying guides, checklists, and verified Amazon and eBay product picks.",
+    canonical:"https://www.pullcart.store/category/",
+    jsonLd:{"@context":"https://schema.org","@type":"CollectionPage","name":"Eleven Worlds — PULLCART Buying Guides","url":"https://www.pullcart.store/category/","mainEntity":{"@type":"ItemList","itemListElement":CATS.map(function(c,i){return {"@type":"ListItem","position":i+1,"name":c.name,"url":"https://www.pullcart.store/category/"+c.slug+"/"};})}}
+  });
   app.innerHTML='<div class="wrap"><div class="view-head">'+crumb([["Home","#/"],["Guides"]])+
     '<h1>Eleven worlds</h1><p>A buying guide, the checks that matter, and specific picks in every category — in the '+viewLabel().toLowerCase()+'.</p></div>'+
     '<section class="block" style="padding-top:38px">'+bento()+'</section></div>';
@@ -1970,6 +2004,16 @@ function viewCategory(slug,keepScroll,requestedSub){
     (subArea?'<p>'+esc(subArea[1])+'</p>':"")+'</div>';
   const bannerKey=(catState.sub!=="All"&&PROMO_BANNERS[c.slug+"-"+subSlug(catState.sub)])?(c.slug+"-"+subSlug(catState.sub)):c.slug;
   const heroBlock=PROMO_BANNERS[bannerKey]?('<div class="wrap" style="padding-top:24px">'+crumb([["Home","#/"],["Guides","#/categories"],[c.name]])+promoBannerHTML(bannerKey,true)+'</div>'):catHero(c);
+  setPageSEO({
+    title:c.name+" Buying Guide & Top Picks | PULLCART",
+    desc:c.desc+" Explore "+list.length+" curated "+c.name.toLowerCase()+" picks on PULLCART with buying checks and direct marketplace links.",
+    canonical:"https://www.pullcart.store/category/"+c.slug+"/",
+    jsonLd:{"@context":"https://schema.org","@graph":[
+      {"@type":"CollectionPage","name":c.name+" | PULLCART","url":"https://www.pullcart.store/category/"+c.slug+"/","description":c.desc},
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.pullcart.store/"},{"@type":"ListItem","position":2,"name":c.name,"item":"https://www.pullcart.store/category/"+c.slug+"/"}]},
+      {"@type":"ItemList","itemListElement":list.slice(0,20).map(function(p,i){return {"@type":"ListItem","position":i+1,"name":p.name,"url":"https://www.pullcart.store/product/"+p.id+"/"};})}
+    ]}
+  });
   app.innerHTML=heroBlock+'<div class="wrap">'+guide+
     '<div class="filterbar"><div class="chips" role="group" aria-label="Filter by sub-category">'+chips+'</div>'+
     '<label>SORT <select id="sort-sel" aria-label="Sort picks">'+
@@ -1990,31 +2034,55 @@ function viewProduct(id){
   if(!productVisible(p)){
     app.innerHTML='<div class="wrap"><div class="view-head">'+crumb([["Home","#/"],["Product"]])+
       '<h1>Not shown in this view</h1><p>This pick is not part of the '+viewLabel().toLowerCase()+'. Browse the picks shown in your region.</p></div>'+
-      '<div class="empty"><img src="assets/Pullcart_Symbol_Transparent.png" alt="" /><h2>Plenty still in orbit</h2><p>Twelve guides are open in this view.</p><a class="btn" href="#/categories">Explore the guides '+I.arrow+'</a></div></div>';
+      '<div class="empty"><img src="assets/Pullcart_Symbol_Transparent.png" alt="" /><h2>Plenty still in orbit</h2><p>Eleven guides are open in this view.</p><a class="btn" href="#/categories">Explore the guides '+I.arrow+'</a></div></div>';
     return;
   }
-  const c=p.cat;
+  const c=p.cat, mkt=marketplaceName(p);
   const related=visibleInCategory(c).filter(function(x){return x.id!==p.id;});
+  const faqs=[
+    {q:"Where can I check the current price and availability for "+p.name+"?",a:"Use the Check Price on "+mkt+" button on this page to open the live "+mkt+" listing, where current pricing, shipping, seller details, and stock status are maintained."},
+    {q:"Does PULLCART sell or ship "+p.name+" directly?",a:"No. PULLCART is a product-discovery and buying-guide platform. All purchases, payments, delivery, and returns are handled directly by "+mkt+" and the listing seller."},
+    {q:"What key details should I verify before buying "+p.name+"?",a:"Confirm "+p.attrs.join(", ")+", along with "+c.checks[0].toLowerCase()+" on the "+mkt+" product page before ordering."},
+    {q:"What is "+p.name+" best used for?",a:p.note+" It sits in PULLCART's "+c.name+" ("+p.sub+") guide for shoppers comparing practical everyday options."}
+  ];
+  setPageSEO({
+    title:p.name+" — "+p.sub+" | PULLCART",
+    desc:p.note+" Compare "+p.attrs.join(", ")+" in our "+c.name+" guide and check the live "+mkt+" listing on PULLCART.",
+    canonical:"https://www.pullcart.store/product/"+p.id+"/",
+    ogType:"product",
+    ogImage:"https://www.pullcart.store/"+img(p.visual),
+    jsonLd:{"@context":"https://schema.org","@graph":[
+      {"@type":"Product","name":p.name,"description":p.note+" Key highlights: "+p.attrs.join("; ")+".","image":"https://www.pullcart.store/"+img(p.visual),"category":c.name+" > "+p.sub,"url":"https://www.pullcart.store/product/"+p.id+"/"},
+      {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.pullcart.store/"},{"@type":"ListItem","position":2,"name":c.name,"item":"https://www.pullcart.store/category/"+c.slug+"/"},{"@type":"ListItem","position":3,"name":p.name,"item":"https://www.pullcart.store/product/"+p.id+"/"}]},
+      {"@type":"FAQPage","mainEntity":faqs.map(function(f){return {"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}};})}
+    ]}
+  });
   app.innerHTML='<div class="wrap"><div style="padding-top:30px">'+
     crumb([["Home","#/"],[c.name,"#/c/"+c.slug],[p.sub,subHref(c,p.sub)],[p.name]])+'</div>'+
     '<div class="pd"><div><div class="pd-media product-media" id="pd-main-media">'+mediaHTML(p)+'<span class="visual-chip">'+visualChip(p)+'</span></div>'+(p.gallery?'<div class="pd-gal">'+p.gallery.map(function(g,gi){return '<button type="button" class="'+(gi===0?"on":"")+'" data-gal="'+g+'"><img src="'+g+'" alt="'+esc(p.name)+' view '+(gi+1)+'" /></button>';}).join("")+'</div>':"")+
     '<p class="visual-note">Category photography, not a photograph of this exact model. Confirm the exact item at the partner store.</p></div>'+
-    '<div><span class="p-sub">'+esc(c.name)+' · '+esc(p.sub)+'</span><h1>'+esc(p.name)+'</h1><p class="pd-note">'+esc(p.note)+'</p>'+
+    '<div><span class="p-sub">'+esc(c.name)+' · '+esc(p.sub)+' · '+mkt+'</span><h1>'+esc(p.name)+'</h1><p class="pd-note">'+esc(p.note)+'</p>'+
     '<div class="pd-acts">'+priceLink(p,"btn")+
     '<button class="btn btn-ghost" data-act="wish" data-id="'+p.id+'">'+(wish.has(p.id)?"Saved to wishlist":"Save to wishlist")+'</button>'+
     '<button class="btn btn-ghost" data-act="cmp" data-id="'+p.id+'">'+(compare.indexOf(p.id)>=0?"In comparison":"Compare")+'</button></div>'+
-    '<p class="pd-disc">Affiliate disclosure: PULLCART does not sell this product. The button opens a partner store; PULLCART may earn a commission on qualifying purchases through affiliate links, at no extra cost to you. <a href="#/page/disclosure">Full disclosure</a></p>'+
+    '<p class="pd-disc">Affiliate disclosure: PULLCART does not sell this product. The button opens a '+mkt+' listing; PULLCART may earn a commission on qualifying purchases through affiliate links, at no extra cost to you. <a href="#/page/disclosure">Full disclosure</a></p>'+
     '<ul class="hl">'+p.attrs.map(function(a){return '<li>'+I.check+'<span>'+esc(a)+'</span></li>';}).join("")+'</ul></div></div>'+
-    '<div class="pd-details"><article class="detail-card"><span class="p-sub">Editor\'s note</span><h2>Why it is on the list</h2>'+
-      '<p>'+esc(p.note)+'</p><p>'+esc(c.guide[0])+'</p><h3>Buying checks</h3><ul class="hl">'+
+    '<div class="pd-details"><article class="detail-card"><span class="p-sub">Editor\'s note · AEO &amp; Buyer Guide</span><h2>Why it is on the list &amp; practical use cases</h2>'+
+      '<p>'+esc(p.note)+'</p><p>'+esc(c.guide[0])+'</p>'+
+      '<h3>Benefits &amp; limitations</h3><p>Highlights include '+esc(p.attrs.join(", "))+'. Because PULLCART does not stock or ship items directly, exact variant compatibility, warranty terms, and live stock must be verified on '+mkt+' before ordering.</p>'+
+      '<h3>Buying checks</h3><ul class="hl">'+
       c.checks.map(function(t){return '<li>'+I.check+'<span>'+esc(t)+'</span></li>';}).join("")+
-      '<li>'+I.check+'<span>Exact variant, seller, delivery and returns on the listing</span></li></ul></article>'+
-      '<aside class="detail-card"><span class="p-sub">At a glance</span><h2>Details</h2><table class="spec-table"><tbody>'+
+      '<li>'+I.check+'<span>Exact variant, seller, delivery and returns on the '+mkt+' listing</span></li></ul>'+
+      '<h3>Frequently asked questions</h3>'+
+      faqs.map(function(f){return '<div style="margin-top:14px"><strong>'+esc(f.q)+'</strong><p style="margin-top:4px">'+esc(f.a)+'</p></div>';}).join("")+
+      '</article>'+
+      '<aside class="detail-card"><span class="p-sub">At a glance</span><h2>Specifications &amp; Details</h2><table class="spec-table"><tbody>'+
       '<tr><th scope="row">Product</th><td>'+esc(p.name)+'</td></tr>'+
-      '<tr><th scope="row">Category</th><td>'+esc(c.name)+'</td></tr>'+
+      '<tr><th scope="row">Category</th><td><a href="/category/'+c.slug+'/">'+esc(c.name)+'</a></td></tr>'+
       '<tr><th scope="row">Sub-category</th><td>'+esc(p.sub)+'</td></tr>'+
+      '<tr><th scope="row">Marketplace</th><td>'+mkt+'</td></tr>'+
       p.attrs.map(function(a,i){return '<tr><th scope="row">Key detail '+(i+1)+'</th><td>'+esc(a)+'</td></tr>';}).join("")+
-      '</tbody></table><p style="margin-top:18px">Full specifications belong to the listing, where variants and included items are stated for the exact item you select.</p></aside></div>'+
+      '</tbody></table><p style="margin-top:18px">Full specifications belong to the '+mkt+' listing, where variants and included items are stated for the exact item you select. <a href="/product/'+p.id+'/" style="text-decoration:underline">Canonical product page</a></p></aside></div>'+
     (related.length?'<section class="block"><div class="sec-head"><div><h2>More from <span class="o">'+esc(c.name)+'</span></h2>'+
       '<p>The rest of this guide\'s short list.</p></div><a class="sec-link" href="#/c/'+c.slug+'">Read the guide '+I.arrow+'</a></div>'+
       '<div class="grid4">'+related.map(card).join("")+'</div></section>':"")+'</div>';
@@ -2069,7 +2137,7 @@ function viewSearch(q){
 const PAGES={
   about:{t:"About PULLCART",h:
     '<p class="lede">PULLCART is a cinematic product-discovery platform for shoppers worldwide — part buying guide, part editorial shopping magazine.</p>'+
-    '<h2>What we do</h2><p>We publish twelve category guides and a short list of specific products in each. Picks are selected for clear everyday utility and current shopper demand, then written up in our own words with the checks that matter before you buy.</p>'+
+    '<h2>What we do</h2><p>We publish eleven category guides and a curated list of specific products in each. Picks are selected for clear everyday utility and current shopper demand, then written up in our own words with the checks that matter before you buy.</p>'+
     '<h2>What we don\'t do</h2><p>PULLCART does not sell, stock, fulfil or ship anything, and we are not the store you buy from. Every pick links to a specific partner-store listing, where price, delivery, payment, seller and returns are handled by that store; check the latest details there.</p>'+
     '<h2>Why no prices on our pages?</h2><p>Prices change, and a typed number goes stale the day it is written. “Check Price” takes you to the partner store to check the latest price and details, rather than asking you to trust an old figure.</p>'+
     '<h2>Photography</h2><p>Images on PULLCART are category and product-type visuals, labelled as such. They set the scene; confirm the exact model, variant and packaging at the partner store.</p>'+
@@ -2096,7 +2164,7 @@ const PAGES={
     '<h2>Who you buy from</h2><p>Always a partner store and its sellers — never PULLCART.</p>'},
   privacy:{t:"Privacy Policy",h:
     '<p class="lede">The short version: this site asks for nothing and keeps nothing.</p>'+
-    '<h2>On this site</h2><p>There are no accounts, no forms collecting personal details, and no checkout. Your wishlist and comparison exist only in your browser for the current visit. To choose the Pakistan or international view, the page reads your device timezone and locale on your device; PULLCART does not send or store that signal. Search runs entirely on your device.</p>'+
+    '<h2>On this site</h2><p>There are no accounts, no forms collecting personal details, and no checkout. Your wishlist and comparison exist only in your browser for the current visit. Search runs entirely on your device.</p>'+
     '<h2>Partner stores</h2><p>Clicking through to a partner store is subject to that store\'s own privacy policy, and the store may use standard affiliate tracking to attribute a commission.</p>'+
     '<h2>What we will never do</h2><ul><li>Sell personal data.</li><li>Ask for payment details — payment only ever happens at a partner store.</li><li>Hide tracking behind vague language.</li></ul>'},
   terms:{t:"Terms of Use",h:
@@ -2108,6 +2176,14 @@ const PAGES={
 };
 function viewPage(name){
   const p=PAGES[name]||PAGES.about;
+  const slugMap={about:"about",contact:"contact",faq:"faq",disclosure:"affiliate-disclosure",privacy:"privacy",terms:"terms"};
+  const slug=slugMap[name]||"about";
+  setPageSEO({
+    title:p.t+" | PULLCART",
+    desc:p.t+" — PULLCART global product-discovery platform and buying guides.",
+    canonical:"https://www.pullcart.store/"+slug+"/",
+    jsonLd:{"@context":"https://schema.org","@type":"WebPage","name":p.t,"url":"https://www.pullcart.store/"+slug+"/"}
+  });
   app.innerHTML='<div class="page">'+crumb([["Home","#/"],[p.t]])+'<h1>'+esc(p.t)+'</h1>'+p.h+
     '<p style="margin-top:44px"><a class="btn" href="#/categories">Back to the guides '+I.arrow+'</a></p></div>';
 }
