@@ -1,0 +1,35 @@
+{
+  "total_products": 1891,
+  "amazon_count": 1794,
+  "amazon_pct": 94.9,
+  "ebay_count": 97,
+  "ebay_pct": 5.1,
+  "duplicates_skipped": 263,
+  "shariah_skipped": 100,
+  "added_per_category": {
+    "electronics": 62,
+    "gaming": 40,
+    "home": 86,
+    "kitchen": 48,
+    "women": 104,
+    "men": 94,
+    "beauty": 87,
+    "fitness": 48,
+    "auto": 59,
+    "toys": 1130,
+    "sports": 21
+  },
+  "final_per_category": {
+    "electronics": 72,
+    "gaming": 50,
+    "home": 96,
+    "kitchen": 60,
+    "women": 114,
+    "men": 104,
+    "beauty": 97,
+    "fitness": 58,
+    "auto": 69,
+    "toys": 1140,
+    "sports": 31
+  }
+}

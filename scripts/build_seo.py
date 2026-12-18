@@ -200,6 +200,7 @@ def product_faqs(p, c, mkt):
 
 def build_product_pages(cats):
     urls = []
+    used_titles = set()
     for c in cats:
         prods = c.get("products", [])
         for idx, p in enumerate(prods):
@@ -207,9 +208,18 @@ def build_product_pages(cats):
             mkt = mkt_name(p.get("url", ""))
             img_url = f"{BASE_URL}/assets/v2-{p['visual']}.webp"
             canonical = f"{BASE_URL}/product/{pid}/"
-            title = f"{p['name']} — {p['sub']} Guide | PULLCART"
+            title = f"{p['name']} — {p['sub']} | PULLCART"
             attrs = p.get("attrs", [])
-            desc = f"{p['note']} Key details: {', '.join(attrs[:3])}. Compare in PULLCART's {c['name']} guide and check live availability on {mkt}."
+            asin_or_id = next((a for a in attrs if a.startswith("Amazon ASIN:") or a.startswith("eBay Item:")), pid.upper())
+            if len(title) > 72:
+                title = f"{p['name'][:52].strip()} — {p['sub']} | PULLCART"
+            if title in used_titles:
+                short_code = asin_or_id.split(":")[-1].strip()
+                title = f"{p['name'][:42].strip()} ({short_code}) | PULLCART"
+            used_titles.add(title)
+            desc = f"{p['name']} ({p['sub']}, {asin_or_id}). {', '.join(attrs[:2])}. Compare in PULLCART's {c['name']} guide on {mkt}."
+            if len(desc) > 160:
+                desc = f"{p['name'][:85].strip()} ({p['sub']}, {asin_or_id}) — {c['name']} guide & {mkt} link on PULLCART."
             if len(desc) > 160:
                 desc = desc[:157].rsplit(" ", 1)[0] + "..."
             faqs = product_faqs(p, c, mkt)
