@@ -287,6 +287,14 @@ def build_product_pages(cats):
             )
             checks_html = "".join(f"<li>{esc(ch)}</li>" for ch in c.get("checks", []))
 
+            gal_list = p.get("gallery") or []
+            gal_html = ""
+            if gal_list:
+                thumbs = "".join(
+                    f'<a href="/{esc(g)}" target="_blank" style="display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--product-background);aspect-ratio:1/1"><img src="/{esc(g)}" alt="{esc(p["name"])} gallery image {gi+1}" style="width:100%;height:100%;object-fit:contain;padding:6px" loading="lazy" /></a>'
+                    for gi, g in enumerate(gal_list)
+                )
+                gal_html = f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;margin-top:14px">{thumbs}</div>'
             body = f"""
 <nav class="crumb" aria-label="Breadcrumb">
   <a href="/">Home</a><span>›</span>
@@ -295,8 +303,11 @@ def build_product_pages(cats):
   <span>{esc(p['name'])}</span>
 </nav>
 <section class="pd-grid">
-  <div class="product-media">
-    <img class="product-image" src="{esc(img_src)}" alt="{esc(p['name'])} — {esc(p['sub'])}" title="{esc(p['name'])}" />
+  <div>
+    <div class="product-media">
+      <img class="product-image" src="{esc(img_src)}" alt="{esc(p['name'])} — {esc(p['sub'])}" title="{esc(p['name'])}" />
+    </div>
+    {gal_html}
   </div>
   <div>
     <span class="chip-eyebrow">{esc(c['name'])} · {esc(p['sub'])} · {mkt}</span>
