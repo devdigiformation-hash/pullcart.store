@@ -1,0 +1,191 @@
+{
+  "total_scanned": 1757,
+  "collected_amazon_image_urls": 1826,
+  "incorrect_reused_found": 1681,
+  "published_verified_total": 1586,
+  "verified_amazon_urls": 1510,
+  "verified_licensed_cutouts": 76,
+  "queued_image_verification_required": 171,
+  "cat_stats": {
+    "electronics": {
+      "published": 52,
+      "amazon_image_verified": 46,
+      "licensed_image_verified": 6,
+      "queued_for_review": 18
+    },
+    "gaming": {
+      "published": 41,
+      "amazon_image_verified": 33,
+      "licensed_image_verified": 8,
+      "queued_for_review": 2
+    },
+    "home": {
+      "published": 75,
+      "amazon_image_verified": 69,
+      "licensed_image_verified": 6,
+      "queued_for_review": 18
+    },
+    "kitchen": {
+      "published": 55,
+      "amazon_image_verified": 46,
+      "licensed_image_verified": 9,
+      "queued_for_review": 4
+    },
+    "women": {
+      "published": 89,
+      "amazon_image_verified": 82,
+      "licensed_image_verified": 7,
+      "queued_for_review": 14
+    },
+    "men": {
+      "published": 74,
+      "amazon_image_verified": 66,
+      "licensed_image_verified": 8,
+      "queued_for_review": 24
+    },
+    "beauty": {
+      "published": 79,
+      "amazon_image_verified": 72,
+      "licensed_image_verified": 7,
+      "queued_for_review": 7
+    },
+    "fitness": {
+      "published": 52,
+      "amazon_image_verified": 44,
+      "licensed_image_verified": 8,
+      "queued_for_review": 3
+    },
+    "auto": {
+      "published": 39,
+      "amazon_image_verified": 32,
+      "licensed_image_verified": 7,
+      "queued_for_review": 14
+    },
+    "toys": {
+      "published": 1003,
+      "amazon_image_verified": 1000,
+      "licensed_image_verified": 3,
+      "queued_for_review": 63
+    },
+    "sports": {
+      "published": 27,
+      "amazon_image_verified": 20,
+      "licensed_image_verified": 7,
+      "queued_for_review": 4
+    }
+  },
+  "toys_subcategories": {
+    "Building Sets": 3,
+    "Collectibles": 2,
+    "Creative & Craft Toys": 62,
+    "Outdoor & Active Toys": 77,
+    "STEM & Educational": 97,
+    "Building & Construction": 71,
+    "Collectibles & Games": 320,
+    "Diecast Cars & Models": 58,
+    "RC Cars": 57,
+    "RC Drift & Racing": 16,
+    "RC Off-Road & Crawlers": 108,
+    "Diecast Trucks & Vehicles": 26,
+    "RC Trucks & Monster Trucks": 26,
+    "RC Boats & Aircraft": 80
+  },
+  "sample_audit": [
+    {
+      "name": "Beats Solo 4 On-Ear Headphones, Matte Black",
+      "sub": "Audio",
+      "id": "B0CZPLV566",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/beats-solo-4-black/"
+    },
+    {
+      "name": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones, Black",
+      "sub": "Audio",
+      "id": "sony-wh1000xm5-black",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/sony-wh1000xm5-black/"
+    },
+    {
+      "name": "Bose QuietComfort Headphones, Black",
+      "sub": "Audio",
+      "id": "B0CCZ26B5V",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/bose-quietcomfort-black/"
+    },
+    {
+      "name": "Sony WH-1000XM6 Wireless Headphones, Silver",
+      "sub": "Audio",
+      "id": "sony-wh1000xm6-silver",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/sony-wh1000xm6-silver/"
+    },
+    {
+      "name": "Apple iPhone 16 Unlocked, Refurbished Very Good",
+      "sub": "Smartphones",
+      "id": "iphone-16-unlocked-refurb",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/iphone-16-unlocked-refurb/"
+    },
+    {
+      "name": "Ring Video Doorbell 2, Satin Nickel",
+      "sub": "Smart Home",
+      "id": "ring-video-doorbell-2",
+      "imageSource": "PULLCART Cutout",
+      "imageStatus": "LICENSED_IMAGE_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/ring-video-doorbell-2/"
+    },
+    {
+      "name": "Bluetooth Speaker \u2014 0.65\" Ultra Thin Portable Magnetic Speakers \u2014 Loud&Clear Sound",
+      "sub": "Audio",
+      "id": "B09VGJVNC1",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/bluetooth-speaker-0-65-ultra-thin-portable-b09vgjvnc1/"
+    },
+    {
+      "name": "Solar Charger Portable Power Bank 20000mah External Battery Pack for iphone",
+      "sub": "Gadgets & Accessories",
+      "id": "B0FX2SR7RH",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/solar-charger-portable-power-bank-20000mah-b0fx2sr7rh/"
+    },
+    {
+      "name": "VEGER Fast Charging Portable Charger Built in 2 USB C Cables and Wall Plug",
+      "sub": "Smart Home",
+      "id": "B097TQZ38L",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/veger-fast-charging-portable-charger-built-b097tqz38l/"
+    },
+    {
+      "name": "Phone Charging Pad Magnetic Fast Charging Hub",
+      "sub": "Electronics",
+      "id": "B0H1MSHL5L",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/phone-charging-pad-magnetic-fast-charging-b0h1mshl5l/"
+    },
+    {
+      "name": "W & O Bluetooth Speaker with Wireless Earbuds \u2014 All in One",
+      "sub": "Audio",
+      "id": "B0FPG6QD8P",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/w-o-bluetooth-speaker-with-wireless-earbud-b0fpg6qd8p/"
+    },
+    {
+      "name": "Anker Zolo Magnetic Power Bank \u2014 Compact 10 \u2014 000mAh Wireless Portable Charger with 30W Max Fast Charging",
+      "sub": "Gadgets & Accessories",
+      "id": "B0DCNRJ52X",
+      "imageSource": "Amazon.com",
+      "imageStatus": "AMAZON_IMAGE_URL_VERIFIED",
+      "pageUrl": "https://www.pullcart.store/product/anker-zolo-magnetic-power-bank-compact-10-b0dcnrj52x/"
+    }
+  ]
+}

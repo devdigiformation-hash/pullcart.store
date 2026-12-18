@@ -198,6 +198,15 @@ def product_faqs(p, c, mkt):
     ]
 
 
+def prod_img(p):
+    return p["image"] if p.get("image") else f"/assets/v2-{p['visual']}.webp"
+
+
+def prod_img_abs(p):
+    u = prod_img(p)
+    return u if u.startswith("http") else f"{BASE_URL}{u}"
+
+
 def build_product_pages(cats):
     urls = []
     used_titles = set()
@@ -206,7 +215,8 @@ def build_product_pages(cats):
         for idx, p in enumerate(prods):
             pid = p["id"]
             mkt = mkt_name(p.get("url", ""))
-            img_url = f"{BASE_URL}/assets/v2-{p['visual']}.webp"
+            img_url = prod_img_abs(p)
+            img_src = prod_img(p)
             canonical = f"{BASE_URL}/product/{pid}/"
             title = f"{p['name']} — {p['sub']} | PULLCART"
             attrs = p.get("attrs", [])
@@ -265,7 +275,7 @@ def build_product_pages(cats):
             )
             rel_html = "".join(
                 f"""<article class="p-card">
-                  <div class="p-card-media"><a href="/product/{esc(r['id'])}/"><img class="product-image" src="/assets/v2-{esc(r['visual'])}.webp" alt="{esc(r['name'])} — {esc(r['sub'])}" loading="lazy" /></a></div>
+                  <div class="p-card-media"><a href="/product/{esc(r['id'])}/"><img class="product-image" src="{esc(prod_img(r))}" alt="{esc(r['name'])} — {esc(r['sub'])}" loading="lazy" /></a></div>
                   <div class="p-card-body">
                     <span style="font-size:12px;color:var(--orange-d);font-weight:700">{esc(r['sub'])}</span>
                     <h3><a href="/product/{esc(r['id'])}/">{esc(r['name'])}</a></h3>
@@ -286,7 +296,7 @@ def build_product_pages(cats):
 </nav>
 <section class="pd-grid">
   <div class="product-media">
-    <img class="product-image" src="/assets/v2-{esc(p['visual'])}.webp" alt="{esc(p['name'])} — {esc(p['sub'])} ({esc(p['visualLabel'])})" title="{esc(p['name'])}" />
+    <img class="product-image" src="{esc(img_src)}" alt="{esc(p['name'])} — {esc(p['sub'])}" title="{esc(p['name'])}" />
   </div>
   <div>
     <span class="chip-eyebrow">{esc(c['name'])} · {esc(p['sub'])} · {mkt}</span>
@@ -406,7 +416,7 @@ def build_category_pages(cats):
         }
         cards_html = "".join(
             f"""<article class="p-card">
-              <div class="p-card-media"><a href="/product/{esc(p['id'])}/"><img class="product-image" src="/assets/v2-{esc(p['visual'])}.webp" alt="{esc(p['name'])} — {esc(p['sub'])}" loading="lazy" /></a></div>
+              <div class="p-card-media"><a href="/product/{esc(p['id'])}/"><img class="product-image" src="{esc(prod_img(p))}" alt="{esc(p['name'])} — {esc(p['sub'])}" loading="lazy" /></a></div>
               <div class="p-card-body">
                 <span style="font-size:12px;color:var(--orange-d);font-weight:700">{esc(p['sub'])} · {mkt_name(p.get('url',''))}</span>
                 <h3><a href="/product/{esc(p['id'])}/">{esc(p['name'])}</a></h3>
