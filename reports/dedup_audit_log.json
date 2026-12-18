@@ -1,0 +1,2168 @@
+{
+  "before_total": 1892,
+  "after_total": 1765,
+  "removed_count": 127,
+  "removed_product_dirs": 127,
+  "groups_consolidated": 95,
+  "amazon_count": 1670,
+  "amazon_pct": 94.6,
+  "ebay_count": 95,
+  "ebay_pct": 5.4,
+  "per_category": {
+    "electronics": 70,
+    "gaming": 44,
+    "home": 93,
+    "kitchen": 59,
+    "women": 104,
+    "men": 98,
+    "beauty": 87,
+    "fitness": 55,
+    "auto": 55,
+    "toys": 1069,
+    "sports": 31
+  },
+  "toys_subcategories": {
+    "Collectibles": 3,
+    "Building Sets": 5,
+    "Diecast & Models": 1,
+    "RC Vehicles": 1,
+    "Creative & Craft Toys": 64,
+    "Outdoor & Active Toys": 77,
+    "STEM & Educational": 100,
+    "Building & Construction": 71,
+    "Collectibles & Games": 330,
+    "Diecast Cars & Models": 83,
+    "RC Cars": 59,
+    "RC Drift & Racing": 16,
+    "RC Off-Road & Crawlers": 109,
+    "Diecast Trucks & Vehicles": 29,
+    "RC Trucks & Monster Trucks": 26,
+    "RC Boats & Aircraft": 95
+  },
+  "decisions": [
+    {
+      "kept": {
+        "id": "charmast-10000mah-power-bank-portable-char-b0h2yvzy2s",
+        "name": "charmast 10000mAh Power Bank Portable Charger with 4 Built-in Cables",
+        "url": "https://www.amazon.com/dp/B0H2YVZY2S",
+        "asin": "B0H2YVZY2S",
+        "verified_price_usd": 19.66,
+        "in_stock": true,
+        "seller": "Chen Ying Ke Ji"
+      },
+      "removed": [
+        {
+          "id": "vrurc-portable-charger-4-built-in-cables-p-b0dr84888w",
+          "name": "VRURC Portable Charger,4 Built -in Cables Power Bank 10000mAh,Flight-Safe",
+          "url": "https://www.amazon.com/dp/B0DR84888W",
+          "asin": "B0DR84888W",
+          "verified_price_usd": 22.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "momax-magnetic-portable-mini-wireless-spea-b0fpfpfcbt",
+        "name": "MOMAX Magnetic Portable Mini Wireless Speaker, Clear & Balanced Sound",
+        "url": "https://www.amazon.com/dp/B0FPFPFCBT",
+        "asin": "B0FPFPFCBT",
+        "verified_price_usd": 18.99,
+        "in_stock": true,
+        "seller": "MOMAX GLOBAL"
+      },
+      "removed": [
+        {
+          "id": "momax-magnetic-portable-wireless-speaker-e-b0dnsjgxtx",
+          "name": "MOMAX Magnetic Portable Wireless Speaker, Enhanced Bass & Clear Sound",
+          "url": "https://www.amazon.com/dp/B0DNSJGXTX",
+          "asin": "B0DNSJGXTX",
+          "verified_price_usd": 21.59
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "razer-blackwidow-v4-x-mechanical-gaming-ke-b0c8qyb8w6",
+        "name": "Razer BlackWidow V4 X Mechanical Gaming Keyboard, Yellow Switches, Black",
+        "url": "https://www.amazon.com/dp/B0C8QYB8W6",
+        "asin": "B0C8QYB8W6",
+        "verified_price_usd": 99.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "razer-blackwidow-v4-mechanical-gaming-keyb-b0c6rk64z2",
+          "name": "Razer BlackWidow V4 Mechanical Gaming Keyboard, Green Switches",
+          "url": "https://www.amazon.com/dp/B0C6RK64Z2",
+          "asin": "B0C6RK64Z2",
+          "verified_price_usd": 127.94
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "rgb-87-keys-gaming-keyboard-and-backlit-mo-b07r7p6wtf",
+        "name": "RGB 87 Keys Gaming Keyboard and Backlit Mouse Combo \u2014 BlueFinger USB Wired Rainbow Keyboard",
+        "url": "https://www.amazon.com/dp/B07R7P6WTF",
+        "asin": "B07R7P6WTF",
+        "verified_price_usd": 27.99,
+        "in_stock": true,
+        "seller": "BlueFinger"
+      },
+      "removed": [
+        {
+          "id": "bluefinger-rgb-gaming-keyboard-and-backlit-b07wclz1pl",
+          "name": "BlueFinger RGB Gaming Keyboard and Backlit Mouse Combo \u2014 USB Wired",
+          "url": "https://www.amazon.com/dp/B07WCLZ1PL",
+          "asin": "B07WCLZ1PL",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "desk-organizer-monitor-stand-riser-with-dr-b0fxl4ck4s",
+        "name": "Desk Organizer, Monitor Stand Riser with Drawer and 2 Pen Holders",
+        "url": "https://www.amazon.com/dp/B0FXL4CK4S",
+        "asin": "B0FXL4CK4S",
+        "verified_price_usd": 21.99,
+        "in_stock": true,
+        "seller": "Youbetia Us"
+      },
+      "removed": [
+        {
+          "id": "desk-organizers-and-accessories-dual-monit-b0f5ppdtvr",
+          "name": "Desk Organizers and Accessories \u2014 Dual Monitor Stand Riser with Drawer and 2 Pen Holders",
+          "url": "https://www.amazon.com/dp/B0F5PPDTVR",
+          "asin": "B0F5PPDTVR",
+          "verified_price_usd": 27.99
+        },
+        {
+          "id": "dual-monitor-stand-riser-with-drawer-and-2-b0f1yfddv6",
+          "name": "Dual Monitor Stand Riser with Drawer and 2 Pen Holders",
+          "url": "https://www.amazon.com/dp/B0F1YFDDV6",
+          "asin": "B0F1YFDDV6",
+          "verified_price_usd": 27.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "gianotter-monitor-stand-with-drawer-and-2-b0csfh1r36",
+        "name": "gianotter Monitor Stand with Drawer and 2 Pen Holders",
+        "url": "https://www.amazon.com/dp/B0CSFH1R36",
+        "asin": "B0CSFH1R36",
+        "verified_price_usd": 19.99,
+        "in_stock": true,
+        "seller": "Tensirock Store"
+      },
+      "removed": [
+        {
+          "id": "computer-monitor-stand-with-drawer-and-2-p-b0fc2p5r8m",
+          "name": "Computer Monitor Stand with Drawer and 2 Pen Holders, Black",
+          "url": "https://www.amazon.com/dp/B0FC2P5R8M",
+          "asin": "B0FC2P5R8M",
+          "verified_price_usd": 19.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "adjustable-wood-computer-monitor-stand-ris-b0gs98t287",
+        "name": "Adjustable Wood Computer Monitor Stand Riser \u2014 Office Desk Organizer and Accessories for Monitor \u2014 Laptop",
+        "url": "https://www.amazon.com/dp/B0GS98T287",
+        "asin": "B0GS98T287",
+        "verified_price_usd": 12.59,
+        "in_stock": true,
+        "seller": "ECOLOVI US"
+      },
+      "removed": [
+        {
+          "id": "adjustable-monitor-stand-riser-for-desk-wo-b0g4qg6c59",
+          "name": "Adjustable Monitor Stand Riser for Desk \u2014 Wood Computer & Laptop Stand \u2014 Desk Organizers and Accessories",
+          "url": "https://www.amazon.com/dp/B0G4QG6C59",
+          "asin": "B0G4QG6C59",
+          "verified_price_usd": 13.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "3-tier-broom-holder-with-cleaning-supplies-b0hf7j1lhz",
+        "name": "3 Tier Broom Holder with Cleaning Supplies Organizer and Wheels",
+        "url": "https://www.amazon.com/dp/B0HF7J1LHZ",
+        "asin": "B0HF7J1LHZ",
+        "verified_price_usd": 63.99,
+        "in_stock": true,
+        "seller": "BBT*TA*NG"
+      },
+      "removed": [
+        {
+          "id": "broom-holder-with-cleaning-supplies-organi-b0fk4ptw9w",
+          "name": "Broom Holder with Cleaning Supplies Organizer",
+          "url": "https://www.amazon.com/dp/B0FK4PTW9W",
+          "asin": "B0FK4PTW9W",
+          "verified_price_usd": 69.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "coffee-carafe-for-keeping-hot-102oz-3l-air-ebay-004335",
+        "name": "Coffee Carafe for Keeping Hot - 102oz/3L Airpot Coffee Dispenser with Pump",
+        "url": "https://www.ebay.com/itm/205984004335",
+        "asin": null,
+        "verified_price_usd": null,
+        "in_stock": null,
+        "seller": null
+      },
+      "removed": [
+        {
+          "id": "airpot-coffee-dispenser-with-pump-coffee-c-ebay-494496",
+          "name": "Airpot Coffee Dispenser with Pump - Coffee Carafes for Keeping Hot",
+          "url": "https://www.ebay.com/itm/366821494496",
+          "asin": null,
+          "verified_price_usd": null
+        },
+        {
+          "id": "coffee-carafe-for-keeping-hot-102oz-airpot-ebay-760030",
+          "name": "Coffee Carafe for Keeping Hot - 102oz Airpot Coffee Dispenser with Pump",
+          "url": "https://www.ebay.com/itm/800929760030",
+          "asin": null,
+          "verified_price_usd": null
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "cord-organizer-for-appliances-upgraded-kit-b0bcx3kpym",
+        "name": "Cord Organizer for Appliances, Upgraded Kitchen Cord Organizer keeper",
+        "url": "https://www.amazon.com/dp/B0BCX3KPYM",
+        "asin": "B0BCX3KPYM",
+        "verified_price_usd": 8.99,
+        "in_stock": true,
+        "seller": "YoucoxDirect"
+      },
+      "removed": [
+        {
+          "id": "cord-organizer-for-appliances-b0bz8xpdvl",
+          "name": "Cord Organizer for Appliances",
+          "url": "https://www.amazon.com/dp/B0BZ8XPDVL",
+          "asin": "B0BZ8XPDVL",
+          "verified_price_usd": 9.98
+        },
+        {
+          "id": "upgraded-cord-organizer-organization-and-s-b0c7h5kp3q",
+          "name": "Upgraded Cord Organizer \u2014 Organization and Storage for Kitchen Appliances \u2014 Cord Keeper \u2014 Cord Wrapper",
+          "url": "https://www.amazon.com/dp/B0C7H5KP3Q",
+          "asin": "B0C7H5KP3Q",
+          "verified_price_usd": 11.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "tote-bags-for-women-top-handle-satchel-pur-b0cn663ygd",
+        "name": "Tote Bags for Women Top Handle Satchel Purses",
+        "url": "https://www.amazon.com/dp/B0CN663YGD",
+        "asin": "B0CN663YGD",
+        "verified_price_usd": 29.99,
+        "in_stock": true,
+        "seller": "Montana Blue Boutique"
+      },
+      "removed": [
+        {
+          "id": "purses-and-handbags-for-women-shoulder-tot-b07s62nty3",
+          "name": "Purses and Handbags for Women Shoulder Tote Bags Top Handle Satchel",
+          "url": "https://www.amazon.com/dp/B07S62NTY3",
+          "asin": "B07S62NTY3",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "travel-sunglasses-case-organizer-4-pack-fo-b0dyjkl22q",
+        "name": "Travel Sunglasses Case Organizer 4 Pack for Women, Hard Shell",
+        "url": "https://www.amazon.com/dp/B0DYJKL22Q",
+        "asin": "B0DYJKL22Q",
+        "verified_price_usd": 17.99,
+        "in_stock": true,
+        "seller": "Grapsa"
+      },
+      "removed": [
+        {
+          "id": "travel-sunglasses-case-organizer-2-4-6-8-p-b0dbl7tmy7",
+          "name": "Travel Sunglasses Case Organizer 2/4/6/8 Pack for Women, Hard Shell",
+          "url": "https://www.amazon.com/dp/B0DBL7TMY7",
+          "asin": "B0DBL7TMY7",
+          "verified_price_usd": 17.99
+        },
+        {
+          "id": "travel-sunglasses-organizer-case-hard-shel-b0fwrb32s4",
+          "name": "Travel Sunglasses Organizer Case, Hard Shell Sunglasses Travel Case",
+          "url": "https://www.amazon.com/dp/B0FWRB32S4",
+          "asin": "B0FWRB32S4",
+          "verified_price_usd": 19.99
+        },
+        {
+          "id": "hard-shell-travel-sunglasses-organizer-por-b0gzndj4xv",
+          "name": "Hard Shell Travel Sunglasses Organizer, Portable Multiple Glasses Case for Travelling",
+          "url": "https://www.amazon.com/dp/B0GZNDJ4XV",
+          "asin": "B0GZNDJ4XV",
+          "verified_price_usd": 22.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "travel-sunglasses-organizer-foldable-trave-b0fl2p1xwc",
+        "name": "Travel Sunglasses Organizer \u2014 Foldable Travel Sunglass Case with 5 Slots for Multiple Pairs",
+        "url": "https://www.amazon.com/dp/B0FL2P1XWC",
+        "asin": "B0FL2P1XWC",
+        "verified_price_usd": 11.99,
+        "in_stock": true,
+        "seller": "CO-Z FORTUNE TRADING LIMITED"
+      },
+      "removed": [
+        {
+          "id": "travel-sunglasses-organizer-sunglasses-tra-b0bdl4m1cx",
+          "name": "Travel Sunglasses Organizer, Sunglasses Travel Case for Multiple Pairs",
+          "url": "https://www.amazon.com/dp/B0BDL4M1CX",
+          "asin": "B0BDL4M1CX",
+          "verified_price_usd": 13.95
+        },
+        {
+          "id": "sunglasses-travel-organizer-case-for-multi-b0dfy82x3s",
+          "name": "Sunglasses Travel Organizer Case for Multiple Pairs",
+          "url": "https://www.amazon.com/dp/B0DFY82X3S",
+          "asin": "B0DFY82X3S",
+          "verified_price_usd": 13.99
+        },
+        {
+          "id": "travel-sunglasses-organizer-case-adjustabl-b0d2kr2pxn",
+          "name": "Travel Sunglasses Organizer Case \u2014 Adjustable Slot For Multiple Pairs",
+          "url": "https://www.amazon.com/dp/B0D2KR2PXN",
+          "asin": "B0D2KR2PXN",
+          "verified_price_usd": 16.99
+        },
+        {
+          "id": "travel-sunglasses-organizer-case-glasses-c-b0gzyw3tqz",
+          "name": "Travel Sunglasses Organizer Case, Glasses Case Multiple Pairs",
+          "url": "https://www.amazon.com/dp/B0GZYW3TQZ",
+          "asin": "B0GZYW3TQZ",
+          "verified_price_usd": 19.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "longjet-sunglasses-organizer-travel-glasse-b0drnc1g27",
+        "name": "Longjet Sunglasses Organizer Travel Glasses Case Eyeglass Storage Holder",
+        "url": "https://www.amazon.com/dp/B0DRNC1G27",
+        "asin": "B0DRNC1G27",
+        "verified_price_usd": 14.99,
+        "in_stock": true,
+        "seller": "Longjet"
+      },
+      "removed": [
+        {
+          "id": "sunglasses-organizer-travel-glasses-case-s-b0cblrbh4j",
+          "name": "Sunglasses Organizer, Travel Glasses Case Storage Portable Sunglasses Storage Case for Women Men",
+          "url": "https://www.amazon.com/dp/B0CBLRBH4J",
+          "asin": "B0CBLRBH4J",
+          "verified_price_usd": 19.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "5-slots-travel-sunglasses-organizer-with-h-b0fhvxtcmd",
+        "name": "5 Slots Travel Sunglasses Organizer With Hook \u2014 Foldable Travel Sunglass Case",
+        "url": "https://www.amazon.com/dp/B0FHVXTCMD",
+        "asin": "B0FHVXTCMD",
+        "verified_price_usd": 10.07,
+        "in_stock": true,
+        "seller": "NongLongHuaXian"
+      },
+      "removed": [
+        {
+          "id": "foldable-travel-sunglasses-organizer-case-b0dmf52b52",
+          "name": "Foldable Travel Sunglasses Organizer Case with 3 Slots",
+          "url": "https://www.amazon.com/dp/B0DMF52B52",
+          "asin": "B0DMF52B52",
+          "verified_price_usd": null
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "men-s-wallet-derrick-leather-rfid-blocking-b00xoxfowo",
+        "name": "Men's Wallet, Derrick Leather RFID-Blocking Wallet, Bifold with Flip ID, Brown",
+        "url": "https://www.amazon.com/dp/B00XOXFOWO",
+        "asin": "B00XOXFOWO",
+        "verified_price_usd": 65.0,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "men-s-derrick-rfid-blocking-leather-bifold-b0cjn718my",
+          "name": "Men's Derrick RFID-Blocking Leather Bifold Wallet with Flip ID Window for Men (Enric Black Belt Set)",
+          "url": "https://www.amazon.com/dp/B0CJN718MY",
+          "asin": "B0CJN718MY",
+          "verified_price_usd": null
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "polarized-ultralight-carbon-fiber-sunglass-b0bc8w9982",
+        "name": "Polarized Ultralight Carbon Fiber Sunglasses for Men DC8277",
+        "url": "https://www.amazon.com/dp/B0BC8W9982",
+        "asin": "B0BC8W9982",
+        "verified_price_usd": 34.99,
+        "in_stock": true,
+        "seller": "Duco Glasses Co., Ltd."
+      },
+      "removed": [
+        {
+          "id": "square-polarized-sunglasses-men-ultralight-b09prhhm23",
+          "name": "Square Polarized Sunglasses Men: Ultralight Carbon Fiber UV400",
+          "url": "https://www.amazon.com/dp/B09PRHHM23",
+          "asin": "B09PRHHM23",
+          "verified_price_usd": 35.98
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "polarized-aviator-sunglasses-for-men-women-b0ct4kxr1q",
+        "name": "Polarized Aviator Sunglasses for Men Women UV400 Driving Shades",
+        "url": "https://www.amazon.com/dp/B0CT4KXR1Q",
+        "asin": "B0CT4KXR1Q",
+        "verified_price_usd": 15.79,
+        "in_stock": true,
+        "seller": "Eiuizah-US"
+      },
+      "removed": [
+        {
+          "id": "aviator-polarized-sunglasses-for-men-squar-b08r5dzky9",
+          "name": "Aviator Polarized Sunglasses for Men: Square UV400 Driving",
+          "url": "https://www.amazon.com/dp/B08R5DZKY9",
+          "asin": "B08R5DZKY9",
+          "verified_price_usd": 16.99
+        },
+        {
+          "id": "aviator-sunglasses-men-polarized-women-cla-b07t35zk7x",
+          "name": "Aviator Sunglasses Men Polarized Women Classic UV400 Driving",
+          "url": "https://www.amazon.com/dp/B07T35ZK7X",
+          "asin": "B07T35ZK7X",
+          "verified_price_usd": 16.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "square-polarized-sunglasses-for-men-and-wo-b0c7kyktl5",
+        "name": "Square Polarized Sunglasses for Men and Women Lightweight Frame Sun Glasses with UV Protection",
+        "url": "https://www.amazon.com/dp/B0C7KYKTL5",
+        "asin": "B0C7KYKTL5",
+        "verified_price_usd": 12.98,
+        "in_stock": true,
+        "seller": "DTONIMA"
+      },
+      "removed": [
+        {
+          "id": "polarized-sunglasses-for-men-lightweight-t-b07fgvcgvf",
+          "name": "Polarized Sunglasses for Men Lightweight TR90 Frame UV400 Protection Square Sun Glasses",
+          "url": "https://www.amazon.com/dp/B07FGVCGVF",
+          "asin": "B07FGVCGVF",
+          "verified_price_usd": 30.59
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "polarized-sports-sunglasses-for-men-uv400-b07ysqmbzn",
+        "name": "Polarized Sports Sunglasses For Men UV400 Protection",
+        "url": "https://www.amazon.com/dp/B07YSQMBZN",
+        "asin": "B07YSQMBZN",
+        "verified_price_usd": 12.97,
+        "in_stock": true,
+        "seller": "FAGUMA"
+      },
+      "removed": [
+        {
+          "id": "sports-polarized-sunglasses-for-men-uv400-b0f1t9g71f",
+          "name": "Sports Polarized Sunglasses For Men UV400 Protection",
+          "url": "https://www.amazon.com/dp/B0F1T9G71F",
+          "asin": "B0F1T9G71F",
+          "verified_price_usd": 21.97
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "gs5-electric-heated-gua-sha-tool-red-light-b0fpch9s11",
+        "name": "GS5 Electric Heated Gua Sha Tool, Red Light Face Massager, Red",
+        "url": "https://www.amazon.com/dp/B0FPCH9S11",
+        "asin": "B0FPCH9S11",
+        "verified_price_usd": 49.99,
+        "in_stock": true,
+        "seller": "Zdeer Beauty"
+      },
+      "removed": [
+        {
+          "id": "gs5-electric-heated-gua-sha-kit-red-light-b0gcztf6xg",
+          "name": "GS5 Electric Heated Gua Sha Kit, Red Light Face Massager Tool, Pink",
+          "url": "https://www.amazon.com/dp/B0GCZTF6XG",
+          "asin": "B0GCZTF6XG",
+          "verified_price_usd": 62.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "7-color-galvanic-machines-red-light-therap-b0dt46hxcl",
+        "name": "7 Color Galvanic Machines - Red Light Therapy for Face and Neck \u2014 Face Massager Tool for Wrinkles",
+        "url": "https://www.amazon.com/dp/B0DT46HXCL",
+        "asin": "B0DT46HXCL",
+        "verified_price_usd": 29.99,
+        "in_stock": true,
+        "seller": "CQL Store"
+      },
+      "removed": [
+        {
+          "id": "red-light-therapy-for-face-and-neck-7-colo-b0hdbbcpx8",
+          "name": "Red Light Therapy for Face and Neck \u2014 7 Color Light Based Face Massager Tool",
+          "url": "https://www.amazon.com/dp/B0HDBBCPX8",
+          "asin": "B0HDBBCPX8",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "nuderma-professional-skin-therapy-wand-por-b07p9265ff",
+        "name": "NuDerma Professional Skin Therapy Wand - Portable Skin Therapy Machine with 6 Neon & Argon Wands",
+        "url": "https://www.amazon.com/dp/B07P9265FF",
+        "asin": "B07P9265FF",
+        "verified_price_usd": 79.95,
+        "in_stock": true,
+        "seller": "Aquasonic Official"
+      },
+      "removed": [
+        {
+          "id": "pure-daily-care-nuderma-clinical-portable-b086m3xrk1",
+          "name": "Pure Daily Care NuDerma Clinical Portable Skin Therapy Wand \u2014 Machine with 6 Fusion Neon + Argon Wands",
+          "url": "https://www.amazon.com/dp/B086M3XRK1",
+          "asin": "B086M3XRK1",
+          "verified_price_usd": 99.95
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "inia-flare-3-in-1-red-light-therapy-beauty-b0cz764yvz",
+        "name": "INIA Flare 3-in-1 Red Light Therapy Beauty Device for Face & Neck White",
+        "url": "https://www.amazon.com/dp/B0CZ764YVZ",
+        "asin": "B0CZ764YVZ",
+        "verified_price_usd": 89.99,
+        "in_stock": true,
+        "seller": "INIA Official US"
+      },
+      "removed": [
+        {
+          "id": "inia-flare-3-in-1-microcurrent-facial-devi-b0gy4krm1r",
+          "name": "INIA Flare 3-in-1 Microcurrent Facial Device Red Light Therapy for Face",
+          "url": "https://www.amazon.com/dp/B0GY4KRM1R",
+          "asin": "B0GY4KRM1R",
+          "verified_price_usd": 93.49
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "moyac-7-in-1-face-massager-tool-red-light-b0d961fxt5",
+        "name": "MOYAC 7 in 1 Face Massager Tool \u2014 Red Light Therapy for Face and Neck \u2014 Red Light Therapy Wand",
+        "url": "https://www.amazon.com/dp/B0D961FXT5",
+        "asin": "B0D961FXT5",
+        "verified_price_usd": 12.59,
+        "in_stock": true,
+        "seller": "GS-Manufacture"
+      },
+      "removed": [
+        {
+          "id": "7-in-1-face-massager-tool-red-light-therap-b0g7gwzpqb",
+          "name": "7 in 1 Face Massager Tool \u2014 Red Light Therapy for Face and Neck \u2014 Red Light Therapy Wand",
+          "url": "https://www.amazon.com/dp/B0G7GWZPQB",
+          "asin": "B0G7GWZPQB",
+          "verified_price_usd": 16.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "makeup-organizer-with-drawers-skincare-sto-b0fmhrhphw",
+        "name": "Makeup Organizer with Drawers \u2014 Skincare Storage Box for Vanity \u2014 Multiple Compartments",
+        "url": "https://www.amazon.com/dp/B0FMHRHPHW",
+        "asin": "B0FMHRHPHW",
+        "verified_price_usd": 17.99,
+        "in_stock": true,
+        "seller": "Halafe"
+      },
+      "removed": [
+        {
+          "id": "makeup-organizer-with-drawers-skincare-org-b0d8kx1q3t",
+          "name": "Makeup Organizer with Drawers \u2014 Skincare Organizer for Vanity \u2014 Storage Box with Handle",
+          "url": "https://www.amazon.com/dp/B0D8KX1Q3T",
+          "asin": "B0D8KX1Q3T",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "makeup-organizer-with-2-drawers-countertop-b0f1ydksnh",
+        "name": "Makeup Organizer with 2 Drawers, Countertop Cosmetic Storage for Vanity",
+        "url": "https://www.amazon.com/dp/B0F1YDKSNH",
+        "asin": "B0F1YDKSNH",
+        "verified_price_usd": 9.49,
+        "in_stock": true,
+        "seller": "DiRen"
+      },
+      "removed": [
+        {
+          "id": "makeup-organizer-countertop-vanity-with-dr-b0gmqcj3v4",
+          "name": "Makeup Organizer Countertop Vanity with Drawers Cosmetic Skincare Bathroom Storage Gift for Women Teens Girls",
+          "url": "https://www.amazon.com/dp/B0GMQCJ3V4",
+          "asin": "B0GMQCJ3V4",
+          "verified_price_usd": 14.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "makeup-organizer-countertop-for-vanity-wit-b0f9t2f52p",
+        "name": "Makeup Organizer Countertop for Vanity, with Brush Holder & Drawers",
+        "url": "https://www.amazon.com/dp/B0F9T2F52P",
+        "asin": "B0F9T2F52P",
+        "verified_price_usd": 19.99,
+        "in_stock": true,
+        "seller": "Booklov-US"
+      },
+      "removed": [
+        {
+          "id": "hblife-makeup-organizer-countertop-with-dr-b0gqzcmd4g",
+          "name": "HBlife Makeup Organizer Countertop with Drawers \u2014 Vanity Organizers with Brush Holder",
+          "url": "https://www.amazon.com/dp/B0GQZCMD4G",
+          "asin": "B0GQZCMD4G",
+          "verified_price_usd": 27.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "makeup-organizer-countertop-large-capacity-b0fwc3gz37",
+        "name": "Makeup Organizer Countertop, Large Capacity Skincare Organizer for Vanity",
+        "url": "https://www.amazon.com/dp/B0FWC3GZ37",
+        "asin": "B0FWC3GZ37",
+        "verified_price_usd": 32.99,
+        "in_stock": true,
+        "seller": "YGJT.INC"
+      },
+      "removed": [
+        {
+          "id": "makeup-organizer-for-vanity-large-capacity-b0g3pqzvqb",
+          "name": "Makeup Organizer for Vanity \u2014 Large Capacity Skincare Organizers and Storage with Drawers",
+          "url": "https://www.amazon.com/dp/B0G3PQZVQB",
+          "asin": "B0G3PQZVQB",
+          "verified_price_usd": 35.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "makeup-organizer-with-3-drawers-bathroom-c-b08p2ycqy4",
+        "name": "Makeup Organizer with 3 Drawers, Bathroom Counter Organizer.",
+        "url": "https://www.amazon.com/dp/B08P2YCQY4",
+        "asin": "B08P2YCQY4",
+        "verified_price_usd": 25.99,
+        "in_stock": true,
+        "seller": "MIUOPUR"
+      },
+      "removed": [
+        {
+          "id": "makeup-organizer-with-stackable-drawers-ba-b0cqp2rb9f",
+          "name": "Makeup Organizer with Stackable Drawers, Bathroom Counter Organizer.",
+          "url": "https://www.amazon.com/dp/B0CQP2RB9F",
+          "asin": "B0CQP2RB9F",
+          "verified_price_usd": 25.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "resistance-bands-with-handles-10-50-lbs-ex-b0h8yk4l1t",
+        "name": "Resistance Bands with Handles, 10-50 lbs Exercise Bands for Working Out",
+        "url": "https://www.amazon.com/dp/B0H8YK4L1T",
+        "asin": "B0H8YK4L1T",
+        "verified_price_usd": 18.99,
+        "in_stock": true,
+        "seller": "GZNaxu"
+      },
+      "removed": [
+        {
+          "id": "resistance-bands-with-handles-exercise-ban-b0cgr7skhb",
+          "name": "Resistance Bands with Handles, Exercise Bands Set for Working Out",
+          "url": "https://www.amazon.com/dp/B0CGR7SKHB",
+          "asin": "B0CGR7SKHB",
+          "verified_price_usd": 42.29
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "pilates-kit-complete-pilates-equipment-for-b0fxl8pdk1",
+        "name": "Pilates Kit, Complete Pilates Equipment for Women Home Workouts",
+        "url": "https://www.amazon.com/dp/B0FXL8PDK1",
+        "asin": "B0FXL8PDK1",
+        "verified_price_usd": 23.69,
+        "in_stock": true,
+        "seller": "MDH Direct"
+      },
+      "removed": [
+        {
+          "id": "at-home-pilates-kit-for-home-workouts-pila-b0gf3jsntr",
+          "name": "At Home Pilates Kit for Home Workouts, Pilates Set, Pilates Equipment",
+          "url": "https://www.amazon.com/dp/B0GF3JSNTR",
+          "asin": "B0GF3JSNTR",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "pilates-kit-for-women-home-workout-pilates-b0h1bkyxgm",
+        "name": "Pilates Kit for Women Home Workout, Pilates Equipment Set",
+        "url": "https://www.amazon.com/dp/B0H1BKYXGM",
+        "asin": "B0H1BKYXGM",
+        "verified_price_usd": 24.99,
+        "in_stock": true,
+        "seller": "JELUTAR"
+      },
+      "removed": [
+        {
+          "id": "pilates-kit-home-pilates-kit-with-weights-b0h2yqppvp",
+          "name": "Pilates Kit \u2014 Home Pilates Kit with Weights \u2014 Pilates Equipment for Home Workout",
+          "url": "https://www.amazon.com/dp/B0H2YQPPVP",
+          "asin": "B0H2YQPPVP",
+          "verified_price_usd": 30.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "jump-starter-with-air-compressor-b0gjcw8wnf",
+        "name": "Jump Starter with Air Compressor",
+        "url": "https://www.amazon.com/dp/B0GJCW8WNF",
+        "asin": "B0GJCW8WNF",
+        "verified_price_usd": 53.99,
+        "in_stock": true,
+        "seller": "Tinyoak ZX"
+      },
+      "removed": [
+        {
+          "id": "5000a-jump-starter-with-air-compressor-b0g7yqgm2l",
+          "name": "5000A Jump Starter with Air Compressor",
+          "url": "https://www.amazon.com/dp/B0G7YQGM2L",
+          "asin": "B0G7YQGM2L",
+          "verified_price_usd": 69.99
+        },
+        {
+          "id": "2026new-model-5000a-jump-starter-with-air-b0dblnv4k4",
+          "name": "[2026NEW Model] 5000A Jump Starter with Air Compressor",
+          "url": "https://www.amazon.com/dp/B0DBLNV4K4",
+          "asin": "B0DBLNV4K4",
+          "verified_price_usd": 69.99
+        },
+        {
+          "id": "6000a-jump-starter-with-air-compressor-b0fqc2p6br",
+          "name": "6000A Jump Starter with Air Compressor",
+          "url": "https://www.amazon.com/dp/B0FQC2P6BR",
+          "asin": "B0FQC2P6BR",
+          "verified_price_usd": 69.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "car-battery-charger-jump-starter-with-air-b0d7v7qfgk",
+        "name": "Car Battery Charger Jump Starter with Air Compressor",
+        "url": "https://www.amazon.com/dp/B0D7V7QFGK",
+        "asin": "B0D7V7QFGK",
+        "verified_price_usd": 59.96,
+        "in_stock": true,
+        "seller": "Geeneu"
+      },
+      "removed": [
+        {
+          "id": "car-battery-jump-starter-with-air-compress-b0fmd8z8k2",
+          "name": "Car Battery Jump Starter with Air Compressor 4500A 150PSI",
+          "url": "https://www.amazon.com/dp/B0FMD8Z8K2",
+          "asin": "B0FMD8Z8K2",
+          "verified_price_usd": 99.99
+        },
+        {
+          "id": "car-battery-jump-starter-with-air-compress-b0fpqrnyhg",
+          "name": "Car Battery Jump Starter with Air Compressor 6000A 150PSI",
+          "url": "https://www.amazon.com/dp/B0FPQRNYHG",
+          "asin": "B0FPQRNYHG",
+          "verified_price_usd": 115.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "acmount-w160-5000a-jump-starter-with-air-c-b0ctcps76g",
+        "name": "ACMOUNT W160 5000A Jump Starter with Air Compressor 150PSI, 12V Jump Box",
+        "url": "https://www.amazon.com/dp/B0CTCPS76G",
+        "asin": "B0CTCPS76G",
+        "verified_price_usd": 66.49,
+        "in_stock": true,
+        "seller": "Acmount Direct"
+      },
+      "removed": [
+        {
+          "id": "acmount-d18-6000a-jump-starter-with-air-co-b0fmy62ll5",
+          "name": "ACMOUNT D18 6000A Jump Starter with Air Compressor 150PSI, 12V Jump Box",
+          "url": "https://www.amazon.com/dp/B0FMY62LL5",
+          "asin": "B0FMY62LL5",
+          "verified_price_usd": 69.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "gooloo-a7-jump-starter-with-air-compressor-b0fkh3rsjk",
+        "name": "GOOLOO A7 Jump Starter with Air Compressor - 6000A & 160PSI Jump Box",
+        "url": "https://www.amazon.com/dp/B0FKH3RSJK",
+        "asin": "B0FKH3RSJK",
+        "verified_price_usd": 129.98,
+        "in_stock": true,
+        "seller": "GOOLOO"
+      },
+      "removed": [
+        {
+          "id": "gooloo-a9-ultra-jump-starter-with-air-comp-b0hfsfjrk3",
+          "name": "GOOLOO A9 Ultra Jump Starter with Air Compressor - 6000A & 160PSI Jump Box",
+          "url": "https://www.amazon.com/dp/B0HFSFJRK3",
+          "asin": "B0HFSFJRK3",
+          "verified_price_usd": 179.98
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "vacuum-magnetic-car-phone-holder-360-adjus-b0g8t7jq4r",
+        "name": "Vacuum Magnetic Car Phone Holder, 360\u00b0 Adjustable MagSafe Car Mount",
+        "url": "https://www.amazon.com/dp/B0G8T7JQ4R",
+        "asin": "B0G8T7JQ4R",
+        "verified_price_usd": 12.99,
+        "in_stock": true,
+        "seller": "GAOYONG"
+      },
+      "removed": [
+        {
+          "id": "tecknet-car-phone-holder-vacuum-magnetic-3-b0gyyf9v55",
+          "name": "TECKNET Car Phone Holder,Vacuum Magnetic 360\u00b0Adjustable MagSafe Car Mount",
+          "url": "https://www.amazon.com/dp/B0GYYF9V55",
+          "asin": "B0GYYF9V55",
+          "verified_price_usd": 19.99
+        },
+        {
+          "id": "vacuum-magnetic-phone-holder-vacuum-magnet-b0dtht4t22",
+          "name": "Vacuum Magnetic Phone Holder \u2014 Vacuum Magnetic Car Phone Mount",
+          "url": "https://www.amazon.com/dp/B0DTHT4T22",
+          "asin": "B0DTHT4T22",
+          "verified_price_usd": 25.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "vacuum-magnetic-phone-holder-for-car-elect-b0dt1b8t8z",
+        "name": "Vacuum Magnetic Phone Holder for Car \u2014 Electric Vacuum Suction Magnetic Car Phone Mount",
+        "url": "https://www.amazon.com/dp/B0DT1B8T8Z",
+        "asin": "B0DT1B8T8Z",
+        "verified_price_usd": 12.95,
+        "in_stock": true,
+        "seller": "ZSIA"
+      },
+      "removed": [
+        {
+          "id": "electric-vacuum-suction-cup-magnetic-phone-b0djh62scr",
+          "name": "Electric Vacuum Suction Cup Magnetic Phone Mount \u2014 360 Rotatable Magnetic Cell Phone Holder",
+          "url": "https://www.amazon.com/dp/B0DJH62SCR",
+          "asin": "B0DJH62SCR",
+          "verified_price_usd": 18.59
+        },
+        {
+          "id": "electric-vacuum-magsafe-magnetic-phone-mou-b0dbhc6wyz",
+          "name": "Electric Vacuum MagSafe Magnetic Phone Mount, Suction Cup Holder for Car",
+          "url": "https://www.amazon.com/dp/B0DBHC6WYZ",
+          "asin": "B0DBHC6WYZ",
+          "verified_price_usd": 18.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "xo-upgraded-nano-gel-vacuum-magnetic-phone-b0glpsrlr9",
+        "name": "XO Upgraded Nano Gel Vacuum Magnetic Phone Holder",
+        "url": "https://www.amazon.com/dp/B0GLPSRLR9",
+        "asin": "B0GLPSRLR9",
+        "verified_price_usd": 9.99,
+        "in_stock": true,
+        "seller": "XO Direct"
+      },
+      "removed": [
+        {
+          "id": "d-lumina-upgraded-360-nano-gel-vacuum-phon-b0gg9lkmnw",
+          "name": "D-Lumina Upgraded 360 Nano Gel Vacuum Phone Holder for Dashboard",
+          "url": "https://www.amazon.com/dp/B0GG9LKMNW",
+          "asin": "B0GG9LKMNW",
+          "verified_price_usd": 13.99
+        },
+        {
+          "id": "upgraded-360-nano-gel-vacuum-magnetic-phon-b0g4r9zn1y",
+          "name": "Upgraded 360\u00b0 Nano Gel Vacuum Magnetic Phone Holder",
+          "url": "https://www.amazon.com/dp/B0G4R9ZN1Y",
+          "asin": "B0G4R9ZN1Y",
+          "verified_price_usd": 23.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "2026-upgraded-vacuum-magnetic-car-phone-ho-b0hlrwlpfd",
+        "name": "2026 Upgraded Vacuum Magnetic Car Phone Holder 360\u00b0 Reinforced 96LBS Ultra Suction Cup Phone Mount for MagSafe",
+        "url": "https://www.amazon.com/dp/B0HLRWLPFD",
+        "asin": "B0HLRWLPFD",
+        "verified_price_usd": 19.67,
+        "in_stock": true,
+        "seller": "ZAYZEE"
+      },
+      "removed": [
+        {
+          "id": "rca-upgraded-vacuum-magnetic-car-phone-hol-b0fp34v36j",
+          "name": "RCA Upgraded Vacuum Magnetic Car Phone Holder 360\u00b0 Reinforced 96LBS Ultra Suction Cup Phone Mount for MagSafe",
+          "url": "https://www.amazon.com/dp/B0FP34V36J",
+          "asin": "B0FP34V36J",
+          "verified_price_usd": 19.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "amphibious-remote-control-car-1-18-boys-mo-b0gtz5624h",
+        "name": "Amphibious Remote Control Car, 1:18 Boys Monster Truck Toys with LED Eyes",
+        "url": "https://www.amazon.com/dp/B0GTZ5624H",
+        "asin": "B0GTZ5624H",
+        "verified_price_usd": 33.14,
+        "in_stock": true,
+        "seller": "xingyaoshidai"
+      },
+      "removed": [
+        {
+          "id": "amphibious-remote-control-car-1-18-monster-b0f9l4qq23",
+          "name": "Amphibious Remote Control Car, 1:18 Monster Truck Toys for Boys RC Cars",
+          "url": "https://www.amazon.com/dp/B0F9L4QQ23",
+          "asin": "B0F9L4QQ23",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "remote-control-car-stunt-rc-cars-2-4ghz-do-b0f9p6ml76",
+        "name": "Remote Control Car \u2014 Stunt RC Cars \u2014 2.4GHz Double Sided 360\u00b0 Flips RC Crawler",
+        "url": "https://www.amazon.com/dp/B0F9P6ML76",
+        "asin": "B0F9P6ML76",
+        "verified_price_usd": 23.99,
+        "in_stock": true,
+        "seller": "CM TECH"
+      },
+      "removed": [
+        {
+          "id": "kkones-remote-control-car-2-4ghz-double-si-b07nnzthhh",
+          "name": "KKONES Remote Control Car, 2.4GHz Double Sided 360\u00b0 Flips RC Stunt Car",
+          "url": "https://www.amazon.com/dp/B07NNZTHHH",
+          "asin": "B07NNZTHHH",
+          "verified_price_usd": 24.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "rc-cars-1-14-all-terrain-rc-car-for-adults-b0d9dpyg2s",
+        "name": "Rc Cars 1:14 All Terrain RC Car for Adults & Boys, 4WD Off-Road 40+ KPH",
+        "url": "https://www.amazon.com/dp/B0D9DPYG2S",
+        "asin": "B0D9DPYG2S",
+        "verified_price_usd": 71.99,
+        "in_stock": true,
+        "seller": "Womaqu US"
+      },
+      "removed": [
+        {
+          "id": "1-14-all-terrain-rc-cars-4wd-off-road-remo-b0d7smk713",
+          "name": "1:14 All Terrain RC Cars, 4WD Off-Road Remote Control Car (HS14323)",
+          "url": "https://www.amazon.com/dp/B0D7SMK713",
+          "asin": "B0D7SMK713",
+          "verified_price_usd": 89.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "1-16-scale-all-terrain-fast-rc-cars-for-ad-b0gcf3b5wp",
+        "name": "1:16 Scale All Terrain Fast RC Cars for Adults 40KPH",
+        "url": "https://www.amazon.com/dp/B0GCF3B5WP",
+        "asin": "B0GCF3B5WP",
+        "verified_price_usd": 59.99,
+        "in_stock": true,
+        "seller": "WIAORCHI RC"
+      },
+      "removed": [
+        {
+          "id": "rc-car-for-adults-40kph-1-18-rc-car-all-te-b0glxr7lts",
+          "name": "RC Car for Adults 40KPH,1/18 RC Car,All Terrain Fast Remote Control Car",
+          "url": "https://www.amazon.com/dp/B0GLXR7LTS",
+          "asin": "B0GLXR7LTS",
+          "verified_price_usd": 69.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "remote-control-car-2-4ghz-monster-trucks-t-b0dbqpc4pg",
+        "name": "Remote Control Car \u2014 2.4GHz Monster Trucks Toys \u2014 RC Cars Toys for Boys 3 4 5 6 7 8 Year Old",
+        "url": "https://www.amazon.com/dp/B0DBQPC4PG",
+        "asin": "B0DBQPC4PG",
+        "verified_price_usd": 29.99,
+        "in_stock": true,
+        "seller": "Miss August"
+      },
+      "removed": [
+        {
+          "id": "remote-control-car-2-4ghz-monster-trucks-t-b0d1b6rf8n",
+          "name": "Remote Control Car \u2014 2.4GHz Monster Trucks Toys with Light Spray \u2014 Birthday Gift for Kids 3 4 5 6 7 8",
+          "url": "https://www.amazon.com/dp/B0D1B6RF8N",
+          "asin": "B0D1B6RF8N",
+          "verified_price_usd": 32.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "39-6-giant-rc-semi-trailer-truck-for-kids-b0fsqmnk1r",
+        "name": "39.6\" Giant RC Semi-Trailer Truck for Kids",
+        "url": "https://www.amazon.com/dp/B0FSQMNK1R",
+        "asin": "B0FSQMNK1R",
+        "verified_price_usd": 81.99,
+        "in_stock": true,
+        "seller": "KIDMARKT Toys"
+      },
+      "removed": [
+        {
+          "id": "39-6-inch-16-channel-giant-rc-semi-trailer-b0h5cnkzkz",
+          "name": "39.6-inch 16-Channel Giant RC Semi-Trailer Truck",
+          "url": "https://www.amazon.com/dp/B0H5CNKZKZ",
+          "asin": "B0H5CNKZKZ",
+          "verified_price_usd": 99.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "double-e-rc-car-4wd-monster-trucks-for-boy-b0bblwnwmp",
+        "name": "DOUBLE E RC Car 4WD Monster Trucks for Boys",
+        "url": "https://www.amazon.com/dp/B0BBLWNWMP",
+        "asin": "B0BBLWNWMP",
+        "verified_price_usd": 35.99,
+        "in_stock": true,
+        "seller": "CrestSurge Limited"
+      },
+      "removed": [
+        {
+          "id": "double-e-rc-car-4wd-2-motors-monster-truck-b0bblxkz56",
+          "name": "Double E RC Car 4WD 2 Motors Monster Trucks for Girls",
+          "url": "https://www.amazon.com/dp/B0BBLXKZ56",
+          "asin": "B0BBLXKZ56",
+          "verified_price_usd": 41.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "1-14-fast-rc-cars-for-adults-50-kph-remote-b0hf3d5b2h",
+        "name": "1:14 Fast RC Cars for Adults - 50+ KPH Remote Control Truck",
+        "url": "https://www.amazon.com/dp/B0HF3D5B2H",
+        "asin": "B0HF3D5B2H",
+        "verified_price_usd": 66.48,
+        "in_stock": true,
+        "seller": "Hometall"
+      },
+      "removed": [
+        {
+          "id": "1-14-fast-rc-cars-for-adults-and-boys-50-k-b0hgq2zfdk",
+          "name": "1/14 Fast RC Cars for Adults and Boys, 50 KPH 4WD Offroad RC Truck",
+          "url": "https://www.amazon.com/dp/B0HGQ2ZFDK",
+          "asin": "B0HGQ2ZFDK",
+          "verified_price_usd": 79.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "jada-toys-fast-furious-1970-dodge-charger-b08nlqw7zw",
+        "name": "Jada Toys Fast & Furious 1970 Dodge Charger Die-Cast Car \u2014 1:24 Scale",
+        "url": "https://www.amazon.com/dp/B08NLQW7ZW",
+        "asin": "B08NLQW7ZW",
+        "verified_price_usd": 31.05,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "jada-fast-furious-dom-s-1970-dodge-charger-b07pxv88r7",
+          "name": "Jada Fast & Furious Dom\u2019s 1970 Dodge Charger Diecast Model \u2014 1:24 Scale Durable Die Cast Car",
+          "url": "https://www.amazon.com/dp/B07PXV88R7",
+          "asin": "B07PXV88R7",
+          "verified_price_usd": 32.99
+        },
+        {
+          "id": "jada-toys-fast-furious-1-24-scale-annivers-b0h1skfwdh",
+          "name": "Jada Toys Fast & Furious 1:24 Scale Anniversary Twin Pack Die-Cast Dom\u2019s 1970 Dodge Charger R/T and Brian\u2019s 19",
+          "url": "https://www.amazon.com/dp/B0H1SKFWDH",
+          "asin": "B0H1SKFWDH",
+          "verified_price_usd": 59.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "jada-toys-fast-furious-1-24-brian-s-mitsub-b0799sqsks",
+        "name": "Jada Toys Fast & Furious 1:24 Brian's Mitsubishi Lancer Evolution VII Die-cast Car",
+        "url": "https://www.amazon.com/dp/B0799SQSKS",
+        "asin": "B0799SQSKS",
+        "verified_price_usd": 29.16,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "jada-fast-furious-1-24-brian-s-mitsubishi-b01mdns6ju",
+          "name": "Jada Fast & Furious 1:24 Brian's Mitsubishi Eclipse Die-cast Car, Toys for Kids and Adults",
+          "url": "https://www.amazon.com/dp/B01MDNS6JU",
+          "asin": "B01MDNS6JU",
+          "verified_price_usd": 30.95
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "bburago-1-24-r-p-ferrari-roma-red-b08vjhbw9j",
+        "name": "Bburago 1:24 R&P Ferrari Roma - Red",
+        "url": "https://www.amazon.com/dp/B08VJHBW9J",
+        "asin": "B08VJHBW9J",
+        "verified_price_usd": 29.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "bburago-1-24-ferrari-r-p-12-cilindri-b0dtjhbqt9",
+          "name": "Bburago 1:24 Ferrari R&P 12 Cilindri",
+          "url": "https://www.amazon.com/dp/B0DTJHBQT9",
+          "asin": "B0DTJHBQT9",
+          "verified_price_usd": 33.95
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "1-36-diecast-metal-police-car-toy-set-4-pa-b0gqsw27yp",
+        "name": "1/36 Diecast Metal Police Car Toy Set,4 Pack Pull Back Toy Cars for Kids",
+        "url": "https://www.amazon.com/dp/B0GQSW27YP",
+        "asin": "B0GQSW27YP",
+        "verified_price_usd": 25.99,
+        "in_stock": true,
+        "seller": "Shenzhen Kailijie Trading Co., Ltd."
+      },
+      "removed": [
+        {
+          "id": "metal-diecast-cars-toy-1-36-pull-back-toy-b0fh9l8m6y",
+          "name": "Metal Diecast Cars Toy,1:36 Pull Back Toy Cars with Opening Doors,4 Pack",
+          "url": "https://www.amazon.com/dp/B0FH9L8M6Y",
+          "asin": "B0FH9L8M6Y",
+          "verified_price_usd": 26.88
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "hot-wheels-10-pack-of-toy-race-cars-styles-b0cnjfv6kh",
+        "name": "Hot Wheels 10-Pack of Toy Race Cars (Styles May Vary)",
+        "url": "https://www.amazon.com/dp/B0CNJFV6KH",
+        "asin": "B0CNJFV6KH",
+        "verified_price_usd": 14.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "hot-wheels-10-pack-styles-may-vary-b000b6mkmo",
+          "name": "\u200bHot Wheels 10-Pack (Styles May Vary\u200b)",
+          "url": "https://www.amazon.com/dp/B000B6MKMO",
+          "asin": "B000B6MKMO",
+          "verified_price_usd": 32.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "hot-wheels-formula-1-2025-10-pack-b0g3qkvfjk",
+        "name": "Hot Wheels Formula 1 2025 10-Pack",
+        "url": "https://www.amazon.com/dp/B0G3QKVFJK",
+        "asin": "B0G3QKVFJK",
+        "verified_price_usd": 14.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "hot-wheels-toy-cars-formula-1-5-pack-b0db49gcxl",
+          "name": "Hot Wheels Toy Cars Formula 1 5-Pack",
+          "url": "https://www.amazon.com/dp/B0DB49GCXL",
+          "asin": "B0DB49GCXL",
+          "verified_price_usd": 16.63
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "mattel-disney-and-pixar-cars-10-pack-of-mi-b0d7pv1qmw",
+        "name": "\u200bMattel Disney and Pixar Cars 10-Pack of Mini Racers (Styles May Vary)",
+        "url": "https://www.amazon.com/dp/B0D7PV1QMW",
+        "asin": "B0D7PV1QMW",
+        "verified_price_usd": 24.49,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "mattel-disney-and-pixar-cars-mini-racers-1-b08w1kc3k6",
+          "name": "Mattel Disney and Pixar Cars Mini Racers 10-Pack",
+          "url": "https://www.amazon.com/dp/B08W1KC3K6",
+          "asin": "B08W1KC3K6",
+          "verified_price_usd": 37.79
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "picassotiles-60-piece-magnetic-tiles-clear-b00apvxsm6",
+        "name": "PicassoTiles 60 Piece Magnetic Tiles Clear 3D Building Blocks STEM Ages 3+",
+        "url": "https://www.amazon.com/dp/B00APVXSM6",
+        "asin": "B00APVXSM6",
+        "verified_price_usd": 19.99,
+        "in_stock": true,
+        "seller": "Picasso Toys"
+      },
+      "removed": [
+        {
+          "id": "picassotiles-100-piece-magnetic-tiles-clea-b00au56c5w",
+          "name": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+",
+          "url": "https://www.amazon.com/dp/B00AU56C5W",
+          "asin": "B00AU56C5W",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "magnetic-tiles-building-blocks-for-3-4-5-6-b0bkl6sw3b",
+        "name": "Magnetic Tiles Building Blocks for 3 4 5 6 7 8+ Years Old Boys Girls",
+        "url": "https://www.amazon.com/dp/B0BKL6SW3B",
+        "asin": "B0BKL6SW3B",
+        "verified_price_usd": 9.99,
+        "in_stock": true,
+        "seller": "Mruikeny Toys Products LLC"
+      },
+      "removed": [
+        {
+          "id": "magnetic-tiles-toys-for-3-4-5-6-7-8-year-o-b09j4qscgp",
+          "name": "Magnetic Tiles Toys for 3 4 5 6 7 8+ Year Old Girls Boys Toddlers",
+          "url": "https://www.amazon.com/dp/B09J4QSCGP",
+          "asin": "B09J4QSCGP",
+          "verified_price_usd": 19.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "magna-tiles-micromags-cubes-9-piece-magnet-b0ggv4y9sc",
+        "name": "MAGNA-TILES microMAGS Cubes 9-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+        "url": "https://www.amazon.com/dp/B0GGV4Y9SC",
+        "asin": "B0GGV4Y9SC",
+        "verified_price_usd": 13.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "magna-tiles-micromags-learn-letters-56-pie-b0ggtv2l8w",
+          "name": "MAGNA-TILES microMAGS Learn Letters 56-Piece Magnetic Construction Set, The Original Magnetic Building Brand",
+          "url": "https://www.amazon.com/dp/B0GGTV2L8W",
+          "asin": "B0GGTV2L8W",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "snap-circuits-explorer-sc-100-stem-electro-b00008bfzh",
+        "name": "SNAP CIRCUITS Explorer SC-100 STEM Electronics Kit, 100+ Projects, Ages 8+",
+        "url": "https://www.amazon.com/dp/B00008BFZH",
+        "asin": "B00008BFZH",
+        "verified_price_usd": 23.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "snap-circuits-203-stem-electronics-kit-200-b00p871now",
+          "name": "SNAP CIRCUITS 203 STEM Electronics Kit, 200+ Projects, Ages 8+",
+          "url": "https://www.amazon.com/dp/B00P871NOW",
+          "asin": "B00P871NOW",
+          "verified_price_usd": 50.7
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "stem-13-in-1-education-solar-power-robots-b0c61y6jyn",
+        "name": "STEM 13-in-1 Education Solar Power Robots Toys for Boys Age 8+",
+        "url": "https://www.amazon.com/dp/B0C61Y6JYN",
+        "asin": "B0C61Y6JYN",
+        "verified_price_usd": 14.99,
+        "in_stock": true,
+        "seller": "AsureQ"
+      },
+      "removed": [
+        {
+          "id": "stem-13-in-1-education-solar-power-robots-b0c6kk8q9v",
+          "name": "STEM 13-in-1 Education Solar Power Robots Toys for Boys Age 8-12",
+          "url": "https://www.amazon.com/dp/B0C6KK8Q9V",
+          "asin": "B0C6KK8Q9V",
+          "verified_price_usd": 14.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "sillbird-12-in-1-solar-robot-building-kit-b07t1nzd27",
+        "name": "Sillbird 12-in-1 Solar Robot Building Kit STEM Gift for Boys Ages 8-13",
+        "url": "https://www.amazon.com/dp/B07T1NZD27",
+        "asin": "B07T1NZD27",
+        "verified_price_usd": 19.99,
+        "in_stock": true,
+        "seller": "Fantasy\u00ae US Store"
+      },
+      "removed": [
+        {
+          "id": "12-in-1-solar-powered-robot-building-kits-b07zh3ljb9",
+          "name": "12-in-1 Solar Powered Robot Building Kits Toys \u2014 STEM Birthday Gifts for Boys Ages 8-13 Years",
+          "url": "https://www.amazon.com/dp/B07ZH3LJB9",
+          "asin": "B07ZH3LJB9",
+          "verified_price_usd": 22.99
+        },
+        {
+          "id": "30-in-1-solar-robot-building-kit-stem-gift-b0cd2fy8gy",
+          "name": "30-in-1 Solar Robot Building Kit STEM Gift for Boys Ages 8-13",
+          "url": "https://www.amazon.com/dp/B0CD2FY8GY",
+          "asin": "B0CD2FY8GY",
+          "verified_price_usd": 25.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "national-geographic-magic-chemistry-set-wi-b085wf9chh",
+        "name": "National Geographic Magic Chemistry Set with 10 Tricks for Kids Ages 8-12",
+        "url": "https://www.amazon.com/dp/B085WF9CHH",
+        "asin": "B085WF9CHH",
+        "verified_price_usd": 10.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "national-geographic-kids-magic-kit-with-45-b0d24ltps7",
+          "name": "National Geographic Kids Magic Kit with 45 Tricks for Kids Ages 8-12",
+          "url": "https://www.amazon.com/dp/B0D24LTPS7",
+          "asin": "B0D24LTPS7",
+          "verified_price_usd": 25.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "magnetic-drawing-board-toddler-girl-toys-f-b0bz4h7t9n",
+        "name": "Magnetic Drawing Board \u2014 Toddler Girl Toys for 1-3 Year Old",
+        "url": "https://www.amazon.com/dp/B0BZ4H7T9N",
+        "asin": "B0BZ4H7T9N",
+        "verified_price_usd": 20.99,
+        "in_stock": true,
+        "seller": "SeimomeDirect"
+      },
+      "removed": [
+        {
+          "id": "kikidex-magnetic-drawing-board-toddler-gir-b0bgn1ydjh",
+          "name": "Kikidex Magnetic Drawing Board \u2014 Toddler Girl Toys for 1-3 Year Old",
+          "url": "https://www.amazon.com/dp/B0BGN1YDJH",
+          "asin": "B0BGN1YDJH",
+          "verified_price_usd": 27.99
+        },
+        {
+          "id": "magnetic-drawing-board-for-kids-toddler-to-b0bg1zwdsv",
+          "name": "Magnetic Drawing Board for Kids \u2014 Toddler Toys for 1-2 Year Old Girl",
+          "url": "https://www.amazon.com/dp/B0BG1ZWDSV",
+          "asin": "B0BG1ZWDSV",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "montessori-toys-for-1-2-3-year-old-boys-gi-b094d42lrn",
+        "name": "Montessori Toys for 1 2 3 Year Old Boys Girls Toddlers, Wooden Toys Gifts",
+        "url": "https://www.amazon.com/dp/B094D42LRN",
+        "asin": "B094D42LRN",
+        "verified_price_usd": 11.99,
+        "in_stock": true,
+        "seller": "Childsplay Toy"
+      },
+      "removed": [
+        {
+          "id": "toddlers-montessori-wooden-educational-toy-b098nclfgd",
+          "name": "Toddlers Montessori Wooden Educational Toys for Boys Girls Age 1-3 Year Old",
+          "url": "https://www.amazon.com/dp/B098NCLFGD",
+          "asin": "B098NCLFGD",
+          "verified_price_usd": 19.11
+        },
+        {
+          "id": "busy-board-for-toddlers-montessori-educati-b0d2zd6j2w",
+          "name": "Busy Board for Toddlers - Montessori Educational Toy for 1-3 Year Old Boys & Girls",
+          "url": "https://www.amazon.com/dp/B0D2ZD6J2W",
+          "asin": "B0D2ZD6J2W",
+          "verified_price_usd": 24.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "joyin-kids-bow-and-arrow-set-led-light-up-b0bbzp9442",
+        "name": "JOYIN Kids Bow and Arrow Set \u2014 LED Light Up Archery Toy Set with 9 Suction Cup Arrows",
+        "url": "https://www.amazon.com/dp/B0BBZP9442",
+        "asin": "B0BBZP9442",
+        "verified_price_usd": 19.98,
+        "in_stock": true,
+        "seller": "JoyinDirect"
+      },
+      "removed": [
+        {
+          "id": "2-pack-bow-and-arrow-set-for-kids-light-up-b0bpm627gm",
+          "name": "2 Pack Bow and Arrow Set for Kids \u2014 Light Up Archery Set with 14 Suction Cup Arrows",
+          "url": "https://www.amazon.com/dp/B0BPM627GM",
+          "asin": "B0BPM627GM",
+          "verified_price_usd": 29.69
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "gesture-sensing-rc-stunt-car-hand-controll-b0h9sjltzm",
+        "name": "Gesture Sensing RC Stunt Car, Hand Controlled Twist Car for Kids Ages 6-14",
+        "url": "https://www.amazon.com/dp/B0H9SJLTZM",
+        "asin": "B0H9SJLTZM",
+        "verified_price_usd": 34.99,
+        "in_stock": true,
+        "seller": "OULEJIE-US"
+      },
+      "removed": [
+        {
+          "id": "gesture-sensing-rc-stunt-car-hand-controll-b0cxj57smg",
+          "name": "Gesture Sensing RC Stunt Car, Hand Controlled Remote Control Twist Cars",
+          "url": "https://www.amazon.com/dp/B0CXJ57SMG",
+          "asin": "B0CXJ57SMG",
+          "verified_price_usd": 35.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "foam-remote-control-airplanes-rc-planes-wi-b0hh8cdgsj",
+        "name": "Foam Remote Control Airplanes \u2014 RC Planes with Light \u2014 RCAirplane Fighter Jet for Kids Adults 8-16",
+        "url": "https://www.amazon.com/dp/B0HH8CDGSJ",
+        "asin": "B0HH8CDGSJ",
+        "verified_price_usd": 39.99,
+        "in_stock": true,
+        "seller": "Lovovia"
+      },
+      "removed": [
+        {
+          "id": "foam-remote-control-airplanes-rc-planes-fo-b0dz6gw97k",
+          "name": "Foam Remote Control Airplanes Rc Planes for Kids 4-8 \u2014 Remote Control Planes Fighter Jet with Light",
+          "url": "https://www.amazon.com/dp/B0DZ6GW97K",
+          "asin": "B0DZ6GW97K",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "4drc-foam-rc-plane-for-adults-kids-remote-b0fncxdyzq",
+        "name": "4DRC Foam RC Plane for Adults Kids \u2014 Remote Control Airplane Toys for Boys Kids Adults Beginners",
+        "url": "https://www.amazon.com/dp/B0FNCXDYZQ",
+        "asin": "B0FNCXDYZQ",
+        "verified_price_usd": 39.99,
+        "in_stock": true,
+        "seller": "USEOYESKIDO"
+      },
+      "removed": [
+        {
+          "id": "foam-rc-plane-for-kids-adults-remote-contr-b0h9xttwgg",
+          "name": "Foam RC Plane for Kids Adults, Remote Control Airplane Toys for Boys Gifts",
+          "url": "https://www.amazon.com/dp/B0H9XTTWGG",
+          "asin": "B0H9XTTWGG",
+          "verified_price_usd": 47.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "united-states-postal-mail-truck-usps-1987-b081j2d2bh",
+        "name": "United States Postal Mail Truck USPS 1987 Grumman LLV 1:36 Scale Die Cast Metal 5 Inch Model Toy Truck",
+        "url": "https://www.amazon.com/dp/B081J2D2BH",
+        "asin": "B081J2D2BH",
+        "verified_price_usd": 8.99,
+        "in_stock": true,
+        "seller": "Big Apple Gifts ( USA SELLER )"
+      },
+      "removed": [
+        {
+          "id": "kinsmart-united-states-postal-mail-truck-u-b07rf9w8md",
+          "name": "KiNSMART United States Postal Mail Truck USPS 1987 Grumman LLV 1:36 Scale Die Cast Metal 5 Inch Model Toy Truc",
+          "url": "https://www.amazon.com/dp/B07RF9W8MD",
+          "asin": "B07RF9W8MD",
+          "verified_price_usd": 12.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "okk-robot-building-kit-for-kids-ages-8-14-b08hm4zvqs",
+        "name": "okk Robot Building Kit for Kids Ages 8-14, Remote Control STEM Coding Toy",
+        "url": "https://www.amazon.com/dp/B08HM4ZVQS",
+        "asin": "B08HM4ZVQS",
+        "verified_price_usd": 59.99,
+        "in_stock": true,
+        "seller": "\u2b50\u2b50\u2b50\u2b50\u2b50Toys"
+      },
+      "removed": [
+        {
+          "id": "sillbird-stem-robot-building-kit-with-remo-b0fcy16xrm",
+          "name": "Sillbird STEM Robot Building Kit with Remote Control Gifts for Boys 8-14",
+          "url": "https://www.amazon.com/dp/B0FCY16XRM",
+          "asin": "B0FCY16XRM",
+          "verified_price_usd": 64.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "robot-building-kit-with-remote-control-ste-b0c43b8pqg",
+        "name": "Robot Building Kit with Remote Control STEM Gift for Boys Age 8-12",
+        "url": "https://www.amazon.com/dp/B0C43B8PQG",
+        "asin": "B0C43B8PQG",
+        "verified_price_usd": 55.99,
+        "in_stock": true,
+        "seller": "Suplanet"
+      },
+      "removed": [
+        {
+          "id": "stem-robot-building-kit-with-app-remote-co-b0hjrrmq6z",
+          "name": "STEM Robot Building Kit with APP Remote Control Gifts for Boys 8-12",
+          "url": "https://www.amazon.com/dp/B0HJRRMQ6Z",
+          "asin": "B0HJRRMQ6Z",
+          "verified_price_usd": 59.99
+        },
+        {
+          "id": "sillbird-building-robot-kit-with-remote-co-b0dhzkzp49",
+          "name": "Sillbird Building Robot Kit with Remote Control STEM Gift for Boys Age 8-12",
+          "url": "https://www.amazon.com/dp/B0DHZKZP49",
+          "asin": "B0DHZKZP49",
+          "verified_price_usd": 66.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "montessori-sensory-toys-for-1-2-year-old-b-b0b8sbr6ww",
+        "name": "Montessori Sensory Toys for 1 2 Year Old Boy Girl Gifts, Puzzle for Toddler",
+        "url": "https://www.amazon.com/dp/B0B8SBR6WW",
+        "asin": "B0B8SBR6WW",
+        "verified_price_usd": 12.99,
+        "in_stock": true,
+        "seller": "Longyanguiheng"
+      },
+      "removed": [
+        {
+          "id": "montessori-toys-for-1-2-3-year-old-boy-gir-b0cg8yd7l8",
+          "name": "Montessori Toys for 1 2 3 Year Old Boy Girl, Toddler Learning Toys Gifts",
+          "url": "https://www.amazon.com/dp/B0CG8YD7L8",
+          "asin": "B0CG8YD7L8",
+          "verified_price_usd": 13.99
+        },
+        {
+          "id": "montessori-toys-for-1-2-year-old-girl-and-b0dglcppf4",
+          "name": "Montessori Toys for 1 2 Year Old Girl and Boy Birthday Gifts",
+          "url": "https://www.amazon.com/dp/B0DGLCPPF4",
+          "asin": "B0DGLCPPF4",
+          "verified_price_usd": 13.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "4k-digital-microscope-for-kids-1000x-handh-b0h7rpflw1",
+        "name": "4K Digital Microscope for Kids, 1000X Handheld Microscope with 2'' Screen",
+        "url": "https://www.amazon.com/dp/B0H7RPFLW1",
+        "asin": "B0H7RPFLW1",
+        "verified_price_usd": 28.99,
+        "in_stock": true,
+        "seller": "GinoCaco Direct"
+      },
+      "removed": [
+        {
+          "id": "4k-1000x-handheld-digital-microscope-for-k-b0gwf37p99",
+          "name": "4K 1000X Handheld Digital Microscope for Kids with 2.0\" IPS Screen (Blue)",
+          "url": "https://www.amazon.com/dp/B0GWF37P99",
+          "asin": "B0GWF37P99",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "microscope-for-kids-67-pcs-kids-microscope-b0fjxrsrzl",
+        "name": "Microscope for Kids \u2014 67 Pcs Kids Microscope Science Kit with 100X-1200X Microscope \u2014 Slides and Tools",
+        "url": "https://www.amazon.com/dp/B0FJXRSRZL",
+        "asin": "B0FJXRSRZL",
+        "verified_price_usd": 23.99,
+        "in_stock": true,
+        "seller": "Nagelintoys"
+      },
+      "removed": [
+        {
+          "id": "microscope-for-kids-67-pcs-kids-microscope-b0hb94ycwf",
+          "name": "Microscope for Kids, 67 Pcs Kids Microscope Science Kit Toy with 100X-1200X",
+          "url": "https://www.amazon.com/dp/B0HB94YCWF",
+          "asin": "B0HB94YCWF",
+          "verified_price_usd": 35.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "2-in-1-kids-microscope-telescope-stem-toys-b0g92gp12m",
+        "name": "2-in-1 Kids Microscope & Telescope,STEM Toys Birthday Gifts for Boys Girls",
+        "url": "https://www.amazon.com/dp/B0G92GP12M",
+        "asin": "B0G92GP12M",
+        "verified_price_usd": 32.99,
+        "in_stock": true,
+        "seller": "chenyius"
+      },
+      "removed": [
+        {
+          "id": "2-in-1-kids-microscope-and-telescope-stem-b0gc7k3s6n",
+          "name": "2 in 1 Kids Microscope and Telescope, STEM Educational Toy, Blue",
+          "url": "https://www.amazon.com/dp/B0GC7K3S6N",
+          "asin": "B0GC7K3S6N",
+          "verified_price_usd": 35.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "rc-repair-workstation-aluminum-rc-car-work-b0cz4fksk4",
+        "name": "RC Repair Workstation Aluminum RC Car Work Stand 360 Degree Rotation Lift Lower with Screw Tray for 1/8 1/10 1",
+        "url": "https://www.amazon.com/dp/B0CZ4FKSK4",
+        "asin": "B0CZ4FKSK4",
+        "verified_price_usd": 11.59,
+        "in_stock": true,
+        "seller": "Btspepejoy"
+      },
+      "removed": [
+        {
+          "id": "rc-car-work-stand-aluminum-repair-workstat-b08g55kq7l",
+          "name": "RC Car Work Stand Aluminum Repair Workstation 360 Degree Rotation Lift Lower w/Screw Tray for 1/10 1/12 1/16 S",
+          "url": "https://www.amazon.com/dp/B08G55KQ7L",
+          "asin": "B08G55KQ7L",
+          "verified_price_usd": 12.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "520pcs-universal-rc-screw-kit-screws-assor-b0cmq852w3",
+        "name": "520pcs Universal RC Screw Kit Screws Assortment Set",
+        "url": "https://www.amazon.com/dp/B0CMQ852W3",
+        "asin": "B0CMQ852W3",
+        "verified_price_usd": 9.99,
+        "in_stock": true,
+        "seller": "RC Lelut"
+      },
+      "removed": [
+        {
+          "id": "1000pcs-universal-rc-screw-kit-screws-asso-b09k7k3pwp",
+          "name": "1000pcs Universal RC Screw Kit Screws Assortment Set",
+          "url": "https://www.amazon.com/dp/B09K7K3PWP",
+          "asin": "B09K7K3PWP",
+          "verified_price_usd": 18.75
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "wooden-activity-cube-montessori-toys-for-1-b0cdww9y6l",
+        "name": "Wooden Activity Cube | Montessori Toys for 1 2 3 Year Old Toddler Gifts",
+        "url": "https://www.amazon.com/dp/B0CDWW9Y6L",
+        "asin": "B0CDWW9Y6L",
+        "verified_price_usd": 22.39,
+        "in_stock": true,
+        "seller": "KMTJT"
+      },
+      "removed": [
+        {
+          "id": "joyreal-montessori-toddler-toys-for-1-2-3-b0fnwp9t8m",
+          "name": "Joyreal Montessori Toddler Toys for 1 2 3 Year Old Wooden Car Ramp Toys",
+          "url": "https://www.amazon.com/dp/B0FNWP9T8M",
+          "asin": "B0FNWP9T8M",
+          "verified_price_usd": 29.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "dinosaur-tracks-271-pcs-create-a-dinosaur-b08pb394jt",
+        "name": "Dinosaur Tracks, 271 PCS Create A Dinosaur World Road Race Kids Boys Toys",
+        "url": "https://www.amazon.com/dp/B08PB394JT",
+        "asin": "B08PB394JT",
+        "verified_price_usd": 26.99,
+        "in_stock": true,
+        "seller": "Zhyaol"
+      },
+      "removed": [
+        {
+          "id": "dinosaur-toys-create-a-dinosaur-world-road-b07s6fdhpn",
+          "name": "Dinosaur Toys, Create A Dinosaur World Road Race, Dinosaur Track Toys",
+          "url": "https://www.amazon.com/dp/B07S6FDHPN",
+          "asin": "B07S6FDHPN",
+          "verified_price_usd": 28.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "1-400-for-united-boeing-747-diecast-metal-b0cdlpkg2l",
+        "name": "1/400 for United Boeing 747 Diecast Metal Plane Model with Stand",
+        "url": "https://www.amazon.com/dp/B0CDLPKG2L",
+        "asin": "B0CDLPKG2L",
+        "verified_price_usd": 16.99,
+        "in_stock": true,
+        "seller": "QIYUMOKE"
+      },
+      "removed": [
+        {
+          "id": "1-400-for-aa-boeing-777-diecast-metal-plan-b0cl4khx5w",
+          "name": "1/400 for AA Boeing 777 Diecast Metal Plane Model with Stand",
+          "url": "https://www.amazon.com/dp/B0CL4KHX5W",
+          "asin": "B0CL4KHX5W",
+          "verified_price_usd": 16.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "32595-1-48-us-medium-tank-m4a3e8-sherman-p-b07c4y1c3w",
+        "name": "32595 1/48 US Medium Tank M4A3E8 Sherman Plastic Model Kit",
+        "url": "https://www.amazon.com/dp/B07C4Y1C3W",
+        "asin": "B07C4Y1C3W",
+        "verified_price_usd": 29.4,
+        "in_stock": true,
+        "seller": "Rapid Warehousing"
+      },
+      "removed": [
+        {
+          "id": "35359-1-35-us-medium-tank-m4a3e8-sherman-p-b078wn1rmv",
+          "name": "35359 1/35 US Medium Tank M4A3E8 Sherman Plastic Model Kit",
+          "url": "https://www.amazon.com/dp/B078WN1RMV",
+          "asin": "B078WN1RMV",
+          "verified_price_usd": 47.2
+        },
+        {
+          "id": "35346-1-35-us-medium-tank-m4a3e8-sherman-p-b0168as1xs",
+          "name": "35346 1/35 US Medium Tank M4A3E8 Sherman Plastic Model Kit",
+          "url": "https://www.amazon.com/dp/B0168AS1XS",
+          "asin": "B0168AS1XS",
+          "verified_price_usd": null
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "mewaii-weighted-stuffed-animals-black-cat-b0fhh83jh1",
+        "name": "Mewaii Weighted Stuffed Animals Black Cat Plush, Heatable Coolable, 2-5lbs",
+        "url": "https://www.amazon.com/dp/B0FHH83JH1",
+        "asin": "B0FHH83JH1",
+        "verified_price_usd": 34.19,
+        "in_stock": true,
+        "seller": "MeWaii-US"
+      },
+      "removed": [
+        {
+          "id": "mewaii-weighted-stuffed-animals-owl-plush-b0h69g5qns",
+          "name": "Mewaii Weighted Stuffed Animals Owl Plush, Heatable Coolable, 2-5lbs, 23in",
+          "url": "https://www.amazon.com/dp/B0H69G5QNS",
+          "asin": "B0H69G5QNS",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "110-pcs-doll-clothes-and-accessories-for-1-b0ddh2qyf5",
+        "name": "110 PCS Doll Clothes and Accessories for 11.5 Inch Doll",
+        "url": "https://www.amazon.com/dp/B0DDH2QYF5",
+        "asin": "B0DDH2QYF5",
+        "verified_price_usd": 20.99,
+        "in_stock": true,
+        "seller": "GORISPI"
+      },
+      "removed": [
+        {
+          "id": "137-pcs-doll-closet-clothes-and-accessorie-b0ddhdj5g6",
+          "name": "137 Pcs Doll Closet Clothes and Accessories for 11.5 Inch Dolls",
+          "url": "https://www.amazon.com/dp/B0DDHDJ5G6",
+          "asin": "B0DDHDJ5G6",
+          "verified_price_usd": 29.99
+        },
+        {
+          "id": "76-pcs-doll-car-playset-clothes-and-access-b0ddhdvq5d",
+          "name": "76 Pcs Doll Car Playset Clothes and Accessories with 11.5 Inch Doll",
+          "url": "https://www.amazon.com/dp/B0DDHDVQ5D",
+          "asin": "B0DDHDVQ5D",
+          "verified_price_usd": 37.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "toys-for-1-year-old-girl-gifts-3-in-1-baby-b0d46g8rkb",
+        "name": "Toys for 1 Year Old Girl Gifts: 3 in 1 Baby Musical Mat Toddler Toy Age 1-2",
+        "url": "https://www.amazon.com/dp/B0D46G8RKB",
+        "asin": "B0D46G8RKB",
+        "verified_price_usd": 21.59,
+        "in_stock": true,
+        "seller": "AitbayDirect"
+      },
+      "removed": [
+        {
+          "id": "baby-toys-for-1-year-old-2-in-1-baby-music-b0cdb7f7w3",
+          "name": "Baby Toys for 1 Year Old: 2 in 1 Baby Musical Mat Toddler Toys Age 1-2",
+          "url": "https://www.amazon.com/dp/B0CDB7F7W3",
+          "asin": "B0CDB7F7W3",
+          "verified_price_usd": 27.99
+        },
+        {
+          "id": "toys-for-1-year-old-girl-gifts-3-in-1-baby-b0dbxxvqp3",
+          "name": "Toys for 1 Year Old Girl Gifts: 3 in 1 Baby Music Mat Toddler Toys Age 1-2",
+          "url": "https://www.amazon.com/dp/B0DBXXVQP3",
+          "asin": "B0DBXXVQP3",
+          "verified_price_usd": 29.49
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "wooden-drum-set-for-toddlers-18m-montessor-b0ch39j42v",
+        "name": "Wooden Drum Set for Toddlers 18M+, Montessori Musical Toy for Kids",
+        "url": "https://www.amazon.com/dp/B0CH39J42V",
+        "asin": "B0CH39J42V",
+        "verified_price_usd": 37.99,
+        "in_stock": true,
+        "seller": "baby love home"
+      },
+      "removed": [
+        {
+          "id": "kids-drum-set-montessori-toys-wooden-music-b0dhqpx2tq",
+          "name": "Kids Drum Set, Montessori Toys Wooden Musical Instruments for Baby Toddlers",
+          "url": "https://www.amazon.com/dp/B0DHQPX2TQ",
+          "asin": "B0DHQPX2TQ",
+          "verified_price_usd": 37.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "baby-musical-instruments-montessori-wooden-b0csdsyr5k",
+        "name": "Baby Musical Instruments-Montessori Wooden Toys for Toddlers",
+        "url": "https://www.amazon.com/dp/B0CSDSYR5K",
+        "asin": "B0CSDSYR5K",
+        "verified_price_usd": 35.99,
+        "in_stock": true,
+        "seller": "Weytce"
+      },
+      "removed": [
+        {
+          "id": "baby-musical-instruments-montessori-wooden-b0d7mglvsr",
+          "name": "Baby Musical Instruments - Montessori Wooden Musical Toys for Toddlers Kids",
+          "url": "https://www.amazon.com/dp/B0D7MGLVSR",
+          "asin": "B0D7MGLVSR",
+          "verified_price_usd": 35.99
+        },
+        {
+          "id": "toddlers-musical-instruments-baby-montesso-b0d7z94w6r",
+          "name": "Toddlers Musical Instruments-Baby Montessori Wooden Toys for 18 Month+",
+          "url": "https://www.amazon.com/dp/B0D7Z94W6R",
+          "asin": "B0D7Z94W6R",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "non-slip-splash-pad-for-kids-and-dog-b09m2lft62",
+        "name": "Non-Slip Splash Pad for Kids and Dog",
+        "url": "https://www.amazon.com/dp/B09M2LFT62",
+        "asin": "B09M2LFT62",
+        "verified_price_usd": 22.99,
+        "in_stock": true,
+        "seller": "Civive"
+      },
+      "removed": [
+        {
+          "id": "non-slip-splash-pad-for-kids-and-dog-b09myc8ncs",
+          "name": "Non-Slip Splash Pad for Kids and Dog",
+          "url": "https://www.amazon.com/dp/B09MYC8NCS",
+          "asin": "B09MYC8NCS",
+          "verified_price_usd": 26.95
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "magic-kit-for-kids-with-magician-costume-h-b0hcc3msj3",
+        "name": "Magic Kit for Kids with Magician Costume, Hat, Wand and Magic Accessories",
+        "url": "https://www.amazon.com/dp/B0HCC3MSJ3",
+        "asin": "B0HCC3MSJ3",
+        "verified_price_usd": 29.99,
+        "in_stock": true,
+        "seller": "SHQDD"
+      },
+      "removed": [
+        {
+          "id": "kids-magic-kit-with-magician-costume-hat-a-b0hcnzqnpm",
+          "name": "Kids Magic Kit with Magician Costume, Hat and Wand, Gift for Magic Toys",
+          "url": "https://www.amazon.com/dp/B0HCNZQNPM",
+          "asin": "B0HCNZQNPM",
+          "verified_price_usd": 29.99
+        },
+        {
+          "id": "magic-kit-for-kids-magic-tricks-set-with-m-b0fn6z6n87",
+          "name": "Magic Kit for Kids, Magic Tricks Set with Magician Costume, Wand and Hat",
+          "url": "https://www.amazon.com/dp/B0FN6Z6N87",
+          "asin": "B0FN6Z6N87",
+          "verified_price_usd": 32.99
+        },
+        {
+          "id": "magic-kit-for-kids-magician-costume-hat-wa-b0fplqn2mb",
+          "name": "Magic Kit for Kids, Magician Costume, Hat, Wand, Beginner Magic Tricks Set",
+          "url": "https://www.amazon.com/dp/B0FPLQN2MB",
+          "asin": "B0FPLQN2MB",
+          "verified_price_usd": 34.99
+        },
+        {
+          "id": "kids-magic-kit-magician-costume-set-with-h-b0hb3n14n6",
+          "name": "Kids Magic Kit, Magician Costume Set with Hat & Wand for Pretend Magic Show",
+          "url": "https://www.amazon.com/dp/B0HB3N14N6",
+          "asin": "B0HB3N14N6",
+          "verified_price_usd": 34.99
+        },
+        {
+          "id": "kids-magic-kit-with-magician-costume-hat-w-b0dp4q5kcv",
+          "name": "Kids Magic Kit with Magician Costume, Hat, Wand",
+          "url": "https://www.amazon.com/dp/B0DP4Q5KCV",
+          "asin": "B0DP4Q5KCV",
+          "verified_price_usd": 36.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "rechargeable-walkie-talkie-watches-for-kid-b0ccdpbtg4",
+        "name": "Rechargeable Walkie Talkie Watches for Kids 2Pack, Spy Gear Gift",
+        "url": "https://www.amazon.com/dp/B0CCDPBTG4",
+        "asin": "B0CCDPBTG4",
+        "verified_price_usd": 18.86,
+        "in_stock": true,
+        "seller": "ZLB-US"
+      },
+      "removed": [
+        {
+          "id": "camo-walkie-talkie-watches-for-kids-2-pack-b0fmdplch2",
+          "name": "Camo Walkie Talkie Watches for Kids 2-Pack, Rechargeable Spy Gear Gift",
+          "url": "https://www.amazon.com/dp/B0FMDPLCH2",
+          "asin": "B0FMDPLCH2",
+          "verified_price_usd": 22.49
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "picassotiles-70-piece-marble-run-magnetic-b07v9zz29h",
+        "name": "PicassoTiles 70 Piece Marble Run Magnetic Tiles Race Track STEM Ages 3+",
+        "url": "https://www.amazon.com/dp/B07V9ZZ29H",
+        "asin": "B07V9ZZ29H",
+        "verified_price_usd": 35.99,
+        "in_stock": true,
+        "seller": "Picasso Toys"
+      },
+      "removed": [
+        {
+          "id": "picassotiles-100-piece-marble-run-magnetic-b083xcb7zl",
+          "name": "PicassoTiles 100 Piece Marble Run Magnetic Tiles Race Track STEM Ages 3+",
+          "url": "https://www.amazon.com/dp/B083XCB7ZL",
+          "asin": "B083XCB7ZL",
+          "verified_price_usd": 39.99
+        },
+        {
+          "id": "picassotiles-108-piece-marble-run-race-tra-b09vj7jz72",
+          "name": "PicassoTiles 108 Piece Marble Run Race Track Set with LED Cars STEM Ages 3+",
+          "url": "https://www.amazon.com/dp/B09VJ7JZ72",
+          "asin": "B09VJ7JZ72",
+          "verified_price_usd": 47.09
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "wooden-marble-run-music-tree-montessori-to-b0ggzvj8zv",
+        "name": "Wooden Marble Run Music Tree Montessori Toy for Ages 3+ Ball Drop Toy",
+        "url": "https://www.amazon.com/dp/B0GGZVJ8ZV",
+        "asin": "B0GGZVJ8ZV",
+        "verified_price_usd": 28.99,
+        "in_stock": true,
+        "seller": "Ranqibo"
+      },
+      "removed": [
+        {
+          "id": "wooden-marble-run-for-4-8-music-tree-monte-b0ff4l9793",
+          "name": "Wooden Marble Run for 4-8 Music Tree Montessori Color Sorting Toys 3-5",
+          "url": "https://www.amazon.com/dp/B0FF4L9793",
+          "asin": "B0FF4L9793",
+          "verified_price_usd": 30.99
+        },
+        {
+          "id": "wooden-marble-run-music-tree-montessori-to-b0dq8jj5zz",
+          "name": "Wooden Marble Run Music Tree Montessori Toys Marble Ball Run for 3-5",
+          "url": "https://www.amazon.com/dp/B0DQ8JJ5ZZ",
+          "asin": "B0DQ8JJ5ZZ",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "national-geographic-kids-junior-marble-run-b0gk35y179",
+        "name": "National Geographic Kids Junior Marble Run Ball Drop Toy for Toddlers",
+        "url": "https://www.amazon.com/dp/B0GK35Y179",
+        "asin": "B0GK35Y179",
+        "verified_price_usd": 17.99,
+        "in_stock": true,
+        "seller": "Amazon.com"
+      },
+      "removed": [
+        {
+          "id": "national-geographic-kids-junior-jumbo-marb-b0hlrftsm6",
+          "name": "National Geographic Kids Junior Jumbo Marble Run, 80-Piece Ball Drop Toy",
+          "url": "https://www.amazon.com/dp/B0HLRFTSM6",
+          "asin": "B0HLRFTSM6",
+          "verified_price_usd": 42.49
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "wipkviey-drone-with-camera-for-kids-1080p-b0h8s251q4",
+        "name": "Wipkviey Drone with Camera for Kids, 1080P Mini Drone, 2 Batteries",
+        "url": "https://www.amazon.com/dp/B0H8S251Q4",
+        "asin": "B0H8S251Q4",
+        "verified_price_usd": 34.99,
+        "in_stock": true,
+        "seller": "Tianzi Trading"
+      },
+      "removed": [
+        {
+          "id": "drone-with-camera-1080p-hd-mini-drone-for-b0f26ddhlf",
+          "name": "Drone with Camera 1080P HD \u2014 Mini Drone for Beginners Kids Adults \u2014 RC Quadcopter with 2 Batteries",
+          "url": "https://www.amazon.com/dp/B0F26DDHLF",
+          "asin": "B0F26DDHLF",
+          "verified_price_usd": 39.98
+        },
+        {
+          "id": "drone-with-camera-for-beginners-1080p-hd-f-b0hmbmrxxx",
+          "name": "Drone with Camera for Beginners \u2014 1080P HD FPV Foldable Drone Gift for Kids \u2014 Mini Drone with 2 Batteries",
+          "url": "https://www.amazon.com/dp/B0HMBMRXXX",
+          "asin": "B0HMBMRXXX",
+          "verified_price_usd": 39.99
+        }
+      ]
+    },
+    {
+      "kept": {
+        "id": "1080p-drone-with-camera-for-kids-adults-be-b0hfwwmz89",
+        "name": "1080P Drone with Camera for Kids & Adults Beginners",
+        "url": "https://www.amazon.com/dp/B0HFWWMZ89",
+        "asin": "B0HFWWMZ89",
+        "verified_price_usd": 67.99,
+        "in_stock": true,
+        "seller": "ZuJiaHuan"
+      },
+      "removed": [
+        {
+          "id": "mini-drone-for-kids-with-1080p-camera-remo-b0hgftv768",
+          "name": "Mini Drone for Kids with 1080P Camera - Remote Control Toys Gifts for Boys",
+          "url": "https://www.amazon.com/dp/B0HGFTV768",
+          "asin": "B0HGFTV768",
+          "verified_price_usd": 69.99
+        }
+      ]
+    }
+  ]
+}

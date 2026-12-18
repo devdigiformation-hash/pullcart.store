@@ -9,3 +9,6 @@ pullcart-deploy.zip
 
 /*.png
 /*.jpg
+
+.vercel
+.env*
