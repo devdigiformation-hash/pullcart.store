@@ -89,3 +89,11 @@ This document preserves every standing rule, architectural invariant, and owner 
 - **Orbit Hero**: 8 circling tiles (`4` front, `4` back) orbit smoothly around the central logo (`HERO_TILES`), respecting `prefers-reduced-motion: reduce`, pausing smoothly on hover/focus, and scaling cleanly into a circular stage on mobile (`<= 880px`).
 - **Per-Category Responsive Rules** (`styles/main.css`):
   - Keep existing image framing overrides intact for `pullcart-toys-rc-studio`, `pullcart-beauty-hero-v2`, `pullcart-auto-garage-v2`, `pullcart-gaming-hero-v2`, `pullcart-fitness-hero-v2`, `pullcart-women-hero-v3`, `pullcart-sports-hero-v2`, `pullcart-groceries-hero-v2`, and `pullcart-kitchen-hero-v2`.
+
+---
+
+## 7. Standing Custom-Branded Product Gallery Workflow (18 Dec 2026)
+
+- **Owner-Supplied ZIP Renders**: Future products supplied by the owner arrive as 4–7 PULLCART-branded high-resolution showcase images per product.
+- **4K Preservation & Gallery**: Convert/upscale to `3840px` WebP without degrading quality, set the primary showcase image on the card (`assets/v2-<slug>.webp`) and all 4–7 slides in `gallery` (`assets/gallery/<slug>-{1..N}.webp`).
+- **Dual Card CTAs & Full Landing Page**: Keep `Check Price` (Amazon / eBay / Etsy) alongside `Explore More` on every card, opening the full product landing page with all gallery images, verified specifications, A–Z SEO/AEO/GEO metadata, and updated XML sitemaps.
