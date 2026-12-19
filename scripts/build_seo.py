@@ -65,6 +65,8 @@ h1{font-size:clamp(1.75rem,3vw,2.5rem);margin-bottom:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:20px}
 .p-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .p-card-media{background:var(--product-background);padding:20px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.p-card-media.custom-studio,.media-box.custom-studio{background:transparent;padding:0}
+.p-card-media.custom-studio img,.media-box.custom-studio img{width:100%;height:100%;object-fit:cover;padding:0;display:block}
 .p-card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .p-card-body h3{font-size:1rem}
 .p-card-body p{font-size:13.5px;color:var(--muted);margin:0;flex:1}
@@ -291,7 +293,7 @@ def build_product_pages(cats):
             gal_html = ""
             if gal_list:
                 thumbs = "".join(
-                    f'<a href="/{esc(g)}" target="_blank" style="display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--product-background);aspect-ratio:1/1"><img src="/{esc(g)}" alt="{esc(p["name"])} gallery image {gi+1}" style="width:100%;height:100%;object-fit:contain;padding:6px" loading="lazy" /></a>'
+                    f'<a href="/{esc(g)}" target="_blank" style="display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:{"transparent" if "assets/gallery/" in g else "var(--product-background)"};aspect-ratio:1/1"><img src="/{esc(g)}" alt="{esc(p["name"])} gallery image {gi+1}" style="width:100%;height:100%;object-fit:{"cover" if "assets/gallery/" in g else "contain"};padding:{"0" if "assets/gallery/" in g else "6px"}" loading="lazy" /></a>'
                     for gi, g in enumerate(gal_list)
                 )
                 gal_html = f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;margin-top:14px">{thumbs}</div>'

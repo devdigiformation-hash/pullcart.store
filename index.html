@@ -90,6 +90,9 @@
      wishlist, comparison and related picks all inherit it, so a future
      product cannot arrive with a different background or a cropped frame. */
   .product-media{background:var(--product-background)}
+  .custom-studio{background:transparent !important;--product-image-padding:0px;padding:0 !important}
+  .custom-studio img,.custom-studio img.product-image{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;padding:0 !important;filter:none;display:block}
+  .custom-studio .visual-chip{display:none !important}
   img.product-image{object-fit:contain;object-position:center;background:transparent;
     padding:var(--product-image-padding,18px);transform:none;
     filter:var(--product-shadow)}
@@ -1540,6 +1543,7 @@ function setPageSEO(cfg){
 }
 function prodImg(p){ return (p&&p.image)?p.image:img(p.visual); }
 function prodImgAbs(p){ const u=prodImg(p); return u.indexOf("http")===0?u:("https://www.pullcart.store/"+u); }
+function isCustomStudio(p){ return !!(p&&((p.gallery&&p.gallery.length&&String(p.gallery[0]).indexOf("assets/gallery/")>=0)||(p.image&&String(p.image).indexOf("assets/gallery/")>=0))); }
 function mediaHTML(p){ return '<img class="product-image" src="'+esc(prodImg(p))+'" alt="'+esc(p.name)+' — '+esc(p.sub)+'" title="'+esc(p.name)+'" loading="eager" />'; }
 function visualChip(p){ if(p&&p.image) return "AMAZON VERIFIED"; return p.visual.slice(-5)==="-hero"?"CATEGORY VISUAL":"TYPE VISUAL"; }
 function priceLink(p,cls){
@@ -1567,8 +1571,9 @@ function otherViewNote(n,what){
     ' not shown in your region.</p>':"";
 }
 function card(p){
-  return '<article class="p-card"><div class="p-media product-media"><a href="#/p/'+p.id+'" aria-label="'+esc(p.name)+'">'+mediaHTML(p)+'</a>'+
-    '<span class="visual-chip">'+visualChip(p)+'</span>'+
+  const cs=isCustomStudio(p);
+  return '<article class="p-card"><div class="p-media '+(cs?"custom-studio":"product-media")+'"><a href="#/p/'+p.id+'" aria-label="'+esc(p.name)+'">'+mediaHTML(p)+'</a>'+
+    (cs?'':'<span class="visual-chip">'+visualChip(p)+'</span>')+
     '<button class="wish-btn'+(wish.has(p.id)?" on":"")+'" data-act="wish" data-id="'+p.id+'" aria-label="Save '+esc(p.name)+' to wishlist">'+I.heart+'</button></div>'+
     '<div class="p-body"><span class="p-sub">'+esc(p.cat.name)+' · '+esc(p.sub)+'</span>'+
     '<h3 class="p-name"><a href="#/p/'+p.id+'">'+esc(p.name)+'</a></h3>'+
@@ -2068,9 +2073,10 @@ function viewProduct(id){
       {"@type":"FAQPage","mainEntity":faqs.map(function(f){return {"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}};})}
     ]}
   });
+  const cs=isCustomStudio(p);
   app.innerHTML='<div class="wrap"><div style="padding-top:30px">'+
     crumb([["Home","#/"],[c.name,"#/c/"+c.slug],[p.sub,subHref(c,p.sub)],[p.name]])+'</div>'+
-    '<div class="pd"><div><div class="pd-media product-media" id="pd-main-media">'+mediaHTML(p)+'<span class="visual-chip">'+visualChip(p)+'</span></div>'+(p.gallery?'<div class="pd-gal">'+p.gallery.map(function(g,gi){return '<button type="button" class="'+(gi===0?"on":"")+'" data-gal="'+g+'"><img src="'+g+'" alt="'+esc(p.name)+' view '+(gi+1)+'" /></button>';}).join("")+'</div>':"")+
+    '<div class="pd"><div><div class="pd-media '+(cs?"custom-studio":"product-media")+'" id="pd-main-media">'+mediaHTML(p)+(cs?'':'<span class="visual-chip">'+visualChip(p)+'</span>')+'</div>'+(p.gallery?'<div class="pd-gal">'+p.gallery.map(function(g,gi){return '<button type="button" class="'+(gi===0?"on":"")+'" data-gal="'+g+'"><img src="'+g+'" alt="'+esc(p.name)+' view '+(gi+1)+'" /></button>';}).join("")+'</div>':"")+
     '<p class="visual-note">Category photography, not a photograph of this exact model. Confirm the exact item at the partner store.</p></div>'+
     '<div><span class="p-sub">'+esc(c.name)+' · '+esc(p.sub)+' · '+mkt+'</span><h1>'+esc(p.name)+'</h1><p class="pd-note">'+esc(p.note)+'</p>'+
     '<div class="pd-acts">'+priceLink(p,"btn")+
@@ -2114,7 +2120,8 @@ function viewCompare(){
     body='<div class="empty"><img src="assets/Pullcart_Symbol_Transparent.png" alt="" /><h2>'+(other?"Chosen in the other view":"Nothing to compare yet")+'</h2><p>'+(other?"Choose from the picks shown in your region.":"Add up to three picks with the scales button on any card.")+'</p><a class="btn" href="#/categories">Find picks to compare '+I.arrow+'</a></div>';
   }else{
     body='<section class="block" style="padding-top:38px"><div class="cmp-grid">'+items.map(function(p){
-      return '<article class="cmp-col"><div class="p-media product-media"><a href="#/p/'+p.id+'">'+mediaHTML(p)+'</a><span class="visual-chip">'+visualChip(p)+'</span></div>'+
+      const cs=isCustomStudio(p);
+      return '<article class="cmp-col"><div class="p-media '+(cs?"custom-studio":"product-media")+'"><a href="#/p/'+p.id+'">'+mediaHTML(p)+'</a>'+(cs?'':'<span class="visual-chip">'+visualChip(p)+'</span>')+'</div>'+
       '<div class="cmp-rows"><div class="cmp-row"><b>Pick</b><span class="p-name"><a href="#/p/'+p.id+'">'+esc(p.name)+'</a></span></div>'+
       '<div class="cmp-row"><b>World</b>'+esc(p.cat.name)+'</div><div class="cmp-row"><b>Sub-category</b>'+esc(p.sub)+'</div>'+
       '<div class="cmp-row"><b>Key details</b>'+esc(p.attrs.join(" · "))+'</div>'+
