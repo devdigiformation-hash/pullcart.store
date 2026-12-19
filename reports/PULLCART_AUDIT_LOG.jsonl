@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-19T07:57:11.706929+00:00", "phase": "PHASE_0_TO_3", "action": "READ_ONLY_BACKUP_INVENTORY_AND_CLASSIFICATION", "backup_path": "backups/catalogue_baseline_2026-12-19.json", "backup_sha256": "7c7ce8fcded65a43cccc3a5c513644d5f1c3fefbfedcdc83459e24b604378c2c", "live_site_modified": false}
