@@ -65,8 +65,8 @@ h1{font-size:clamp(1.75rem,3vw,2.5rem);margin-bottom:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:20px}
 .p-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .p-card-media{background:var(--product-background);padding:20px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
-.p-card-media.custom-studio,.media-box.custom-studio{background:transparent;padding:0}
-.p-card-media.custom-studio img,.media-box.custom-studio img{width:100%;height:100%;object-fit:cover;padding:0;display:block}
+.p-card-media.custom-studio,.media-box.custom-studio,.product-media.custom-studio{background:transparent;padding:0}
+.p-card-media.custom-studio img,.media-box.custom-studio img,.product-media.custom-studio img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;padding:0;display:block}
 .p-card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .p-card-body h3{font-size:1rem}
 .p-card-body p{font-size:13.5px;color:var(--muted);margin:0;flex:1}
@@ -201,7 +201,13 @@ def product_faqs(p, c, mkt):
 
 
 def prod_img(p):
-    return p["image"] if p.get("image") else f"/assets/v2-{p['visual']}.webp"
+    if p.get("image"):
+        return p["image"]
+    gal = p.get("gallery") or []
+    if gal:
+        g = gal[0]
+        return g if g.startswith("http") or g.startswith("/") else f"/{g}"
+    return f"/assets/v2-{p['visual']}.webp"
 
 
 def prod_img_abs(p):
@@ -277,7 +283,7 @@ def build_product_pages(cats):
             )
             rel_html = "".join(
                 f"""<article class="p-card">
-                  <div class="p-card-media"><a href="/product/{esc(r['id'])}/"><img class="product-image" src="{esc(prod_img(r))}" alt="{esc(r['name'])} — {esc(r['sub'])}" loading="lazy" /></a></div>
+                  <div class="p-card-media{' custom-studio' if 'assets/gallery/' in prod_img(r) else ''}"><a href="/product/{esc(r['id'])}/"><img class="product-image" src="{esc(prod_img(r))}" alt="{esc(r['name'])} — {esc(r['sub'])}" loading="lazy" /></a></div>
                   <div class="p-card-body">
                     <span style="font-size:12px;color:var(--orange-d);font-weight:700">{esc(r['sub'])}</span>
                     <h3><a href="/product/{esc(r['id'])}/">{esc(r['name'])}</a></h3>
@@ -306,7 +312,7 @@ def build_product_pages(cats):
 </nav>
 <section class="pd-grid">
   <div>
-    <div class="product-media">
+    <div class="product-media{' custom-studio' if 'assets/gallery/' in img_src else ''}">
       <img class="product-image" src="{esc(img_src)}" alt="{esc(p['name'])} — {esc(p['sub'])}" title="{esc(p['name'])}" />
     </div>
     {gal_html}
@@ -429,7 +435,7 @@ def build_category_pages(cats):
         }
         cards_html = "".join(
             f"""<article class="p-card">
-              <div class="p-card-media"><a href="/product/{esc(p['id'])}/"><img class="product-image" src="{esc(prod_img(p))}" alt="{esc(p['name'])} — {esc(p['sub'])}" loading="lazy" /></a></div>
+              <div class="p-card-media{' custom-studio' if 'assets/gallery/' in prod_img(p) else ''}"><a href="/product/{esc(p['id'])}/"><img class="product-image" src="{esc(prod_img(p))}" alt="{esc(p['name'])} — {esc(p['sub'])}" loading="lazy" /></a></div>
               <div class="p-card-body">
                 <span style="font-size:12px;color:var(--orange-d);font-weight:700">{esc(p['sub'])} · {mkt_name(p.get('url',''))}</span>
                 <h3><a href="/product/{esc(p['id'])}/">{esc(p['name'])}</a></h3>
