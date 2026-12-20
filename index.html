@@ -1550,7 +1550,7 @@ function mediaHTML(p){ return '<img class="product-image" src="'+esc(prodImg(p))
 function visualChip(p){ if(p&&p.image) return "AMAZON VERIFIED"; return p.visual.slice(-5)==="-hero"?"CATEGORY VISUAL":"TYPE VISUAL"; }
 function priceLink(p,cls){
   const m=marketplaceName(p);
-  return '<a class="'+(cls||"price-btn")+'" href="'+esc(p.url)+'" target="_blank" rel="noopener" data-product-link="'+p.id+'" aria-label="Check price for '+esc(p.name)+' on '+m+'">Check Price on '+m+' '+I.ext+'</a>';
+  return '<a class="'+(cls||"price-btn")+'" href="'+esc(p.url)+'" target="_blank" rel="sponsored nofollow noopener" data-product-link="'+p.id+'" aria-label="Check price for '+esc(p.name)+' on '+m+'">Check Price on '+m+' '+I.ext+'</a>';
 }
 function bindProductLinks(){
   if(!window.museShopping) return;

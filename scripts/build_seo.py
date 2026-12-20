@@ -324,7 +324,7 @@ def build_product_pages(cats):
     <h1>{esc(p['name'])}</h1>
     <p class="lede">{esc(p['note'])}</p>
     <div class="acts">
-      <a class="btn" href="{esc(p['url'])}" target="_blank" rel="noopener">Check Price on {mkt} ↗</a>
+      <a class="btn" href="{esc(p['url'])}" target="_blank" rel="sponsored nofollow noopener">Check Price on {mkt} ↗</a>
       <a class="btn-ghost" href="/#/p/{esc(pid)}">Interactive View</a>
     </div>
     <div class="disc-note"><b>Marketplace note:</b> PULLCART does not sell or ship this item. Clicking Check Price opens the live {mkt} listing. Confirm exact variant, seller, delivery, and return terms there.</div>
@@ -442,7 +442,7 @@ def build_category_pages(cats):
                 <span style="font-size:12px;color:var(--orange-d);font-weight:700">{esc(p['sub'])} · {mkt_name(p.get('url',''))}</span>
                 <h3><a href="/product/{esc(p['id'])}/">{esc(p['name'])}</a></h3>
                 <p>{esc(p['note'])}</p>
-                <a class="btn" style="padding:10px 16px;font-size:13.5px;justify-content:center" href="{esc(p['url'])}" target="_blank" rel="noopener">Check Price on {mkt_name(p.get('url',''))} ↗</a>
+                <a class="btn" style="padding:10px 16px;font-size:13.5px;justify-content:center" href="{esc(p['url'])}" target="_blank" rel="sponsored nofollow noopener">Check Price on {mkt_name(p.get('url',''))} ↗</a>
               </div>
             </article>"""
             for p in prods
