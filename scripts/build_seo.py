@@ -130,7 +130,7 @@ def page_shell(title, desc, canonical, og_type, og_image, json_ld, body_html, no
 <style>{SHARED_CSS}</style>
 </head>
 <body>
-<div class="disc-bar"><b>Affiliate disclosure:</b> PULLCART does not sell or ship products. Links marked “Check Price” open partner stores; PULLCART may earn a commission at no extra cost to you.</div>
+<div class="disc-bar"><b>Affiliate disclosure:</b> As an Amazon Associate I earn from qualifying purchases. PULLCART does not sell or ship products; links marked “Check Price” open partner stores at no extra cost to you.</div>
 <header class="site">
   <div class="nav-in">
     <a href="/"><img class="logo" src="/assets/Pullcart_Logo_Transparent.png" alt="PULLCART — Your Global Shopping Universe" /></a>
@@ -490,7 +490,7 @@ def build_essential_pages():
         ("faq", "Frequently Asked Questions | PULLCART", "Answers to common questions about PULLCART's buying guides, marketplace links, pricing, and product visuals.", "FAQPage",
          "<h1>Frequently Asked Questions</h1><section class='sec-card'><div class='faq-item'><h3>Does PULLCART sell these products?</h3><p>No. We publish buying guides and link directly to Amazon and eBay listings.</p></div><div class='faq-item'><h3>Why is there no price displayed on PULLCART?</h3><p>Prices and availability change continuously. Use Check Price to view live pricing on Amazon or eBay.</p></div><div class='faq-item'><h3>Do you earn money from links?</h3><p>PULLCART may earn a commission on qualifying purchases made through affiliate links, at no extra cost to you.</p></div></section>"),
         ("affiliate-disclosure", "Affiliate Disclosure | PULLCART", "Read PULLCART's plain-language affiliate disclosure explaining how partner-store links work.", "WebPage",
-         "<h1>Affiliate Disclosure</h1><p class='lede'>PULLCART is an independent affiliate product-discovery platform.</p><section class='sec-card'><p>Links marked Check Price open specific listings on Amazon or eBay. PULLCART may earn a commission on qualifying purchases at no extra cost to you. We do not fabricate prices, ratings, reviews, or stock levels.</p></section>"),
+         "<h1>Affiliate Disclosure</h1><p class='lede'>PULLCART is an independent affiliate product-discovery platform.</p><section class='sec-card'><p>As an Amazon Associate I earn from qualifying purchases. Links marked Check Price open specific listings on Amazon or eBay at no extra cost to you. We do not fabricate prices, ratings, reviews, or stock levels.</p></section>"),
         ("privacy", "Privacy Policy | PULLCART", "Read PULLCART's privacy policy. No accounts, no checkout, and no personal data collection on this site.", "WebPage",
          "<h1>Privacy Policy</h1><p class='lede'>This site asks for nothing and keeps nothing.</p><section class='sec-card'><p>There are no PULLCART accounts, forms collecting personal data, or checkouts. Wishlist and comparison items stay in your browser session only. Partner stores apply their own privacy policies when you click through.</p></section>"),
         ("terms", "Terms of Use | PULLCART", "Terms of Use for browsing PULLCART's buying guides and outbound marketplace links.", "WebPage",
