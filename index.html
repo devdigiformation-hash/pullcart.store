@@ -1549,7 +1549,7 @@ function setPageSEO(cfg){
   const ld=document.getElementById("ld-dynamic");
   if(ld) ld.textContent=cfg.jsonLd?JSON.stringify(cfg.jsonLd):"{}";
 }
-function prodImg(p){ return (p&&p.image)?p.image:img(p.visual); }
+function prodImg(p){ if(p&&p.image) return p.image; if(p&&p.gallery&&p.gallery.length) return p.gallery[0]; return img(p.visual); }
 function prodImgAbs(p){ const u=prodImg(p); return u.indexOf("http")===0?u:("https://www.pullcart.store/"+u); }
 function isCustomStudio(p){ return !!(p&&((p.gallery&&p.gallery.length&&String(p.gallery[0]).indexOf("assets/gallery/")>=0)||(p.image&&String(p.image).indexOf("assets/gallery/")>=0))); }
 function mediaHTML(p){ return '<img class="product-image" src="'+esc(prodImg(p))+'" alt="'+esc(p.name)+' — '+esc(p.sub)+'" title="'+esc(p.name)+'" loading="eager" />'; }
