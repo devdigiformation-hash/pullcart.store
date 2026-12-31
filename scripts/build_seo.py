@@ -93,7 +93,9 @@ def mkt_name(url):
 
 
 def load_cats():
-    with open(os.path.join(ROOT, "index.html"), "r", encoding="utf-8") as f:
+    cat_js = os.path.join(ROOT, "data", "catalog.js")
+    src_path = cat_js if os.path.exists(cat_js) else os.path.join(ROOT, "index.html")
+    with open(src_path, "r", encoding="utf-8") as f:
         text = f.read()
     m = re.search(r"const CATS\s*=\s*(\[.*?\]);", text, re.S)
     if not m:
