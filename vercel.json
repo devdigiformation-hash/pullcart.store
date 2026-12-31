@@ -33,6 +33,177 @@
           "value": "strict-origin-when-cross-origin"
         }
       ]
+    },
+    {
+      "source": "/data/catalog.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/product/1-18-scale-range-rover-diecast-model-car-z-b0hc6j156q/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-18-special-edition-2025-chevrolet-corvet-b0dt4yt3vt/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-18-special-edition-2025-ford-mustang-gtd-b0dt51fyp5/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-24-se-2022-toyota-supra-gr-b0cqkpdtsf/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-24-se-bugatti-bolide-b0c7cxhq92/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-24-special-edition-1957-chevrolet-corvet-b08t254hkv/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/1-24-special-edition-1970-chevrolet-corvet-b08t1s5pgt/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/138pcs-electric-train-set-for-kids-3-4-5-6-b0gzz6yvwz/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/60-pcs-reusable-water-balls-reusable-water-b09yh8wh7v/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/bburago-1-24-lamborghini-revuelto-b0cqz6kf95/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/bburago-1-24-scale-2024-formula-race-mclar-b0dt4zrhf4/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/bburago-1-24-scale-racing-ferrari-fxx-k-di-b01dzxeb9e/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/bunch-o-balloons-crazy-color-by-zuru-200-r-b08cvrcfx3/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/diecast-masters-1-87-ho-cat-ct681-lowboy-c-b0d38bt1yt/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/growsland-splash-pad-for-toddlers-outdoor-b091dk67m6/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/high-speed-remote-control-drift-car-for-ki-b0fmd89rzv/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/jada-the-batman-1-18-batmobile-with-lights-b09vwgdqbg/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/jasonwell-splash-pad-sprinkler-for-kids-60-b0832l4zcd/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/jasonwell-trampoline-sprinkler-kids-outdsi-b08sw2rqsh/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/kids-sprinklers-for-yard-outdoor-activitie-b087fd5xhz/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/maisto-1-24-assembly-line-laferrari-diecas-b00vz2pq7y/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/melissa-doug-splash-patrol-sprinkler-outdo-b01ad1tz7e/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/monster-high-potion-reveal-playset-with-dr-b0g43tn8yc/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/non-slip-splash-pad-for-kids-and-dog-80-ex-b0f1ngc7gj/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/outdoor-water-spray-sprinkler-summer-outsi-b09q37c28d/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/quanquer-600cc-water-guns-for-kids-adults-b0bkvg2l6x/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/spidey-and-his-amazing-friends-marvel-b0dtb3djnl/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/splash-pad-for-kids-dogs-large-sprinkler-p-b0gf35scjy/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/splash-pad-for-toddlers-1-3-dinosaur-baby-b0grm99426/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/toy-cars-trucks-let-s-race-10-pack-b0djsm5l6x/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/tunl-twist-car-wash-18pc-b0cbnq3s6w/",
+      "destination": "/category/toys/",
+      "permanent": true
+    },
+    {
+      "source": "/product/universal-trampoline-sprinkler-net-friendl-b0cxf5k7nk/",
+      "destination": "/category/toys/",
+      "permanent": true
     }
   ]
 }
